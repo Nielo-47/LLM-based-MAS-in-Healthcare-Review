@@ -1,0 +1,2552 @@
+PMID- 39561363
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241119
+LR  - 20241207
+IS  - 1438-8871 (Electronic)
+IS  - 1439-4456 (Print)
+IS  - 1438-8871 (Linking)
+VI  - 26
+DP  - 2024 Nov 19
+TI  - Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent 
+      Conversations Using Large Language Models: Simulation Study.
+PG  - e59439
+LID - 10.2196/59439 [doi]
+LID - e59439
+AB  - BACKGROUND: Cognitive biases in clinical decision-making significantly contribute 
+      to errors in diagnosis and suboptimal patient outcomes. Addressing these biases 
+      presents a formidable challenge in the medical field. OBJECTIVE: This study aimed 
+      to explore the role of large language models (LLMs) in mitigating these biases 
+      through the use of the multi-agent framework. We simulate the clinical 
+      decision-making processes through multi-agent conversation and evaluate its 
+      efficacy in improving diagnostic accuracy compared with humans. METHODS: A total 
+      of 16 published and unpublished case reports where cognitive biases have resulted 
+      in misdiagnoses were identified from the literature. In the multi-agent 
+      framework, we leveraged GPT-4 (OpenAI) to facilitate interactions among different 
+      simulated agents to replicate clinical team dynamics. Each agent was assigned a 
+      distinct role: (1) making the final diagnosis after considering the discussions, 
+      (2) acting as a devil's advocate to correct confirmation and anchoring biases, 
+      (3) serving as a field expert in the required medical subspecialty, (4) 
+      facilitating discussions to mitigate premature closure bias, and (5) recording 
+      and summarizing findings. We tested varying combinations of these agents within 
+      the framework to determine which configuration yielded the highest rate of 
+      correct final diagnoses. Each scenario was repeated 5 times for consistency. The 
+      accuracy of the initial diagnoses and the final differential diagnoses were 
+      evaluated, and comparisons with human-generated answers were made using the 
+      Fisher exact test. RESULTS: A total of 240 responses were evaluated (3 different 
+      multi-agent frameworks). The initial diagnosis had an accuracy of 0% (0/80). 
+      However, following multi-agent discussions, the accuracy for the top 2 
+      differential diagnoses increased to 76% (61/80) for the best-performing 
+      multi-agent framework (Framework 4-C). This was significantly higher compared 
+      with the accuracy achieved by human evaluators (odds ratio 3.49; P=.002). 
+      CONCLUSIONS: The multi-agent framework demonstrated an ability to re-evaluate and 
+      correct misconceptions, even in scenarios with misleading initial investigations. 
+      In addition, the LLM-driven, multi-agent conversation framework shows promise in 
+      enhancing diagnostic accuracy in diagnostically challenging medical scenarios.
+CI  - ©Yuhe Ke, Rui Yang, Sui An Lie, Taylor Xin Yi Lim, Yilin Ning, Irene Li, Hairil 
+      Rizal Abdullah, Daniel Shu Wei Ting, Nan Liu. Originally published in the Journal 
+      of Medical Internet Research (https://www.jmir.org), 19.11.2024.
+FAU - Ke, Yuhe
+AU  - Ke Y
+AUID- ORCID: 0000-0001-7193-4749
+AD  - Centre for Quantitative Medicine, Duke-NUS Medical School, Singapore, Singapore.
+AD  - Department of Anesthesiology, Singapore General Hospital, Singapore, Singapore.
+FAU - Yang, Rui
+AU  - Yang R
+AUID- ORCID: 0009-0006-0597-7197
+AD  - Centre for Quantitative Medicine, Duke-NUS Medical School, Singapore, Singapore.
+FAU - Lie, Sui An
+AU  - Lie SA
+AUID- ORCID: 0000-0001-8565-1934
+AD  - Department of Anesthesiology, Singapore General Hospital, Singapore, Singapore.
+FAU - Lim, Taylor Xin Yi
+AU  - Lim TXY
+AUID- ORCID: 0000-0001-7047-3418
+AD  - Department of Anesthesiology, Singapore General Hospital, Singapore, Singapore.
+FAU - Ning, Yilin
+AU  - Ning Y
+AUID- ORCID: 0000-0002-6758-4472
+AD  - Centre for Quantitative Medicine, Duke-NUS Medical School, Singapore, Singapore.
+FAU - Li, Irene
+AU  - Li I
+AUID- ORCID: 0000-0002-1851-5390
+AD  - Information Technology Center, University of Tokyo, Tokyo, Japan.
+FAU - Abdullah, Hairil Rizal
+AU  - Abdullah HR
+AUID- ORCID: 0000-0003-1916-0832
+AD  - Department of Anesthesiology, Singapore General Hospital, Singapore, Singapore.
+FAU - Ting, Daniel Shu Wei
+AU  - Ting DSW
+AUID- ORCID: 0000-0003-2264-7174
+AD  - Centre for Quantitative Medicine, Duke-NUS Medical School, Singapore, Singapore.
+AD  - Singapore Eye Research Institute, Singapore National Eye Centre, Singapore, 
+      Singapore.
+FAU - Liu, Nan
+AU  - Liu N
+AUID- ORCID: 0000-0003-3610-4883
+AD  - Centre for Quantitative Medicine, Duke-NUS Medical School, Singapore, Singapore.
+AD  - Institute of Data Science, National University of Singapore, Singapore, 
+      Singapore.
+LA  - eng
+PT  - Journal Article
+DEP - 20241119
+PL  - Canada
+TA  - J Med Internet Res
+JT  - Journal of medical Internet research
+JID - 100959882
+SB  - IM
+MH  - Humans
+MH  - *Clinical Decision-Making/methods
+MH  - Cognition
+MH  - Bias
+MH  - Language
+MH  - Computer Simulation
+MH  - Diagnostic Errors/prevention & control
+MH  - Communication
+PMC - PMC11615553
+OTO - NOTNLM
+OT  - clinical decision-making
+OT  - cognitive bias
+OT  - generative artificial intelligence
+OT  - large language model
+OT  - multi-agent
+COIS- Conflicts of Interest: None declared.
+EDAT- 2024/11/19 22:19
+MHDA- 2024/11/20 00:21
+PMCR- 2024/11/19
+CRDT- 2024/11/19 16:53
+PHST- 2024/04/12 00:00 [received]
+PHST- 2024/09/12 00:00 [accepted]
+PHST- 2024/06/21 00:00 [revised]
+PHST- 2024/11/20 00:21 [medline]
+PHST- 2024/11/19 22:19 [pubmed]
+PHST- 2024/11/19 16:53 [entrez]
+PHST- 2024/11/19 00:00 [pmc-release]
+AID - v26i1e59439 [pii]
+AID - 10.2196/59439 [doi]
+PST - epublish
+SO  - J Med Internet Res. 2024 Nov 19;26:e59439. doi: 10.2196/59439.
+
+PMID- 40297237
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250530
+IS  - 2331-8422 (Electronic)
+IS  - 2331-8422 (Linking)
+DP  - 2025 Apr 7
+TI  - DruGagent: Multi-Agent Large Language Model-Based Reasoning for Drug-Target 
+      Interaction Prediction.
+LID - arXiv:2408.13378v4
+AB  - Advancements in large language models (LLMs) allow them to address diverse 
+      questions using human-like interfaces. Still, limitations in their training 
+      prevent them from answering accurately in scenarios that could benefit from 
+      multiple perspectives. Multi-agent systems allow the resolution of questions to 
+      enhance result consistency and reliability. While drug-target interaction (DTI) 
+      prediction is important for drug discovery, existing approaches face challenges 
+      due to complex biological systems and the lack of interpretability needed for 
+      clinical applications. DrugAgent is a multi-agent LLM system for DTI prediction 
+      that combines multiple specialized perspectives with transparent reasoning. Our 
+      system adapts and extends existing multi-agent frameworks by (1) applying 
+      coordinator-based architecture to the DTI domain, (2) integrating domain-specific 
+      data sources, including ML predictions, knowledge graphs, and literature 
+      evidence, and (3) incorporating Chain-of-Thought (CoT) and ReAct (Reason+Act) 
+      frameworks for transparent DTI reasoning. We conducted comprehensive experiments 
+      using a kinase inhibitor dataset, where our multi-agent LLM method outperformed 
+      the non-reasoning multi-agent model (GPT-4o mini) by 45% in F1 score (0.514 vs 
+      0.355). Through ablation studies, we demonstrated the contributions of each 
+      agent, with the AI agent being the most impactful, followed by the KG agent and 
+      search agent. Most importantly, our approach provides detailed, 
+      human-interpretable reasoning for each prediction by combining evidence from 
+      multiple sources - a critical feature for biomedical applications where 
+      understanding the rationale behind predictions is essential for clinical 
+      decision-making and regulatory compliance. Code is available at 
+      https://anonymous.4open.science/r/DrugAgent-B2EA.
+FAU - Inoue, Yoshitaka
+AU  - Inoue Y
+AD  - Dept of Computer Science and Engineering, University of Minnesota, Minneapolis, 
+      MN, USA.
+AD  - Computational Biology Branch, National Library of Medicine, Developmental 
+      Therapeutics Branch, National Cancer Institute, Bethesda, MD, USA.
+FAU - Song, Tianci
+AU  - Song T
+AD  - Dept of Computer Science and Engineering, University of Minnesota Minneapolis, 
+      MN, USA.
+FAU - Wang, Xinling
+AU  - Wang X
+AD  - Khoury College of Computer Sciences, Northeastern University Arlington, VA, USA.
+FAU - Luna, Augustin
+AU  - Luna A
+AD  - Computational Biology Branch, National Library of Medicine, Developmental 
+      Therapeutics Branch, National Cancer Institute, Bethesda, MD, USA.
+FAU - Fu, Tianfan
+AU  - Fu T
+AD  - Department of Computer Science, Nanjing University, Nanjing, Jiangsu, China.
+LA  - eng
+PT  - Journal Article
+PT  - Preprint
+DEP - 20250407
+PL  - United States
+TA  - ArXiv
+JT  - ArXiv
+JID - 101759493
+PMC - PMC12036430
+EDAT- 2025/04/29 06:25
+MHDA- 2025/04/29 06:26
+PMCR- 2025/04/07
+CRDT- 2025/04/29 04:58
+PHST- 2025/04/29 06:25 [pubmed]
+PHST- 2025/04/29 06:26 [medline]
+PHST- 2025/04/29 04:58 [entrez]
+PHST- 2025/04/07 00:00 [pmc-release]
+AID - 2408.13378 [pii]
+PST - epublish
+SO  - ArXiv [Preprint]. 2025 Apr 7:arXiv:2408.13378v4.
+
+PMID- 40724673
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250801
+IS  - 2227-9032 (Print)
+IS  - 2227-9032 (Electronic)
+IS  - 2227-9032 (Linking)
+VI  - 13
+IP  - 14
+DP  - 2025 Jul 8
+TI  - MedScrubCrew: A Medical Multi-Agent Framework for Automating Appointment 
+      Scheduling Based on Patient-Provider Profile Resource Matching.
+LID - 10.3390/healthcare13141649 [doi]
+LID - 1649
+AB  - Background: With advancements in Generative Artificial Intelligence, various 
+      industries have made substantial efforts to integrate this technology to enhance 
+      the efficiency and effectiveness of existing processes or identify potential 
+      weaknesses. Context, however, remains a crucial factor in leveraging 
+      intelligence, especially in high-stakes sectors such as healthcare, where 
+      contextual understanding can lead to life-changing outcomes. Objective: This 
+      research aims to develop a practical medical multi-agent system framework capable 
+      of automating appointment scheduling and triage classification, thus improving 
+      operational efficiency in healthcare settings. Methods: We present MedScrubCrew, 
+      a multi-agent framework integrating established technologies: Gale-Shapley stable 
+      matching algorithm for optimal patient-provider allocation, knowledge graphs for 
+      semantic compatibility profiling, and specialized large language model-based 
+      agents. The framework is designed to emulate the collaborative decision making 
+      processes typical of medical teams. Results: Our evaluation demonstrates that 
+      combining these components within a cohesive multi-agent architecture 
+      substantially enhances operational efficiency, task completeness, and contextual 
+      relevance in healthcare scheduling workflows. Conclusions:MedScrubCrew provides a 
+      practical, implementable blueprint for healthcare automation, addressing 
+      significant inefficiencies in real-world appointment scheduling and patient 
+      triage scenarios.
+FAU - Ruiz Mejia, Jose M
+AU  - Ruiz Mejia JM
+AUID- ORCID: 0000-0002-6923-5612
+AD  - Department of Electrical Engineering and Computer Science, Howard University, 
+      Washington, DC 20059, USA.
+FAU - Rawat, Danda B
+AU  - Rawat DB
+AUID- ORCID: 0000-0003-3638-3464
+AD  - Department of Electrical Engineering and Computer Science, Howard University, 
+      Washington, DC 20059, USA.
+LA  - eng
+GR  - W911NF-20-2-0277/DEVCOM U.S. Army Research Laboratory/
+PT  - Journal Article
+DEP - 20250708
+PL  - Switzerland
+TA  - Healthcare (Basel)
+JT  - Healthcare (Basel, Switzerland)
+JID - 101666525
+PMC - PMC12294997
+OTO - NOTNLM
+OT  - Gale-Shapley Matching
+OT  - agentic workflows
+OT  - clinical decision support system
+OT  - large language model
+OT  - multi-agent system
+OT  - patient-provider profiles
+COIS- The authors declare no conflicts of interest.
+EDAT- 2025/07/29 06:29
+MHDA- 2025/07/29 06:30
+PMCR- 2025/07/08
+CRDT- 2025/07/29 01:13
+PHST- 2025/04/25 00:00 [received]
+PHST- 2025/07/01 00:00 [revised]
+PHST- 2025/07/02 00:00 [accepted]
+PHST- 2025/07/29 06:30 [medline]
+PHST- 2025/07/29 06:29 [pubmed]
+PHST- 2025/07/29 01:13 [entrez]
+PHST- 2025/07/08 00:00 [pmc-release]
+AID - healthcare13141649 [pii]
+AID - healthcare-13-01649 [pii]
+AID - 10.3390/healthcare13141649 [doi]
+PST - epublish
+SO  - Healthcare (Basel). 2025 Jul 8;13(14):1649. doi: 10.3390/healthcare13141649.
+
+PMID- 40073507
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250512
+LR  - 20250512
+IS  - 1361-6560 (Electronic)
+IS  - 0031-9155 (Linking)
+VI  - 70
+IP  - 7
+DP  - 2025 Mar 21
+TI  - A feasibility study of automating radiotherapy planning with large language model 
+      agents.
+LID - 10.1088/1361-6560/adbff1 [doi]
+AB  - Objective.Radiotherapy planning requires significant expertise to balance tumor 
+      control and organ-at-risk (OAR) sparing. Automated planning can improve both 
+      efficiency and quality. This study introduces GPT-Plan, a novel multi-agent 
+      system powered by the GPT-4 family of large language models (LLMs), for 
+      automating the iterative radiotherapy plan optimization.Approach.GPT-Plan uses 
+      LLM-driven agents, mimicking the collaborative clinical workflow of a dosimetrist 
+      and physicist, to iteratively generate and evaluate text-based radiotherapy plans 
+      based on predefined criteria. Supporting tools assist the agents by leveraging 
+      historical plans, mitigating LLM hallucinations, and balancing exploration and 
+      exploitation. Performance was evaluated on 12 lung (IMRT) and 5 cervical (VMAT) 
+      cancer cases, benchmarked against the ECHO auto-planning method and manual plans. 
+      The impact of historical plan retrieval on efficiency was also 
+      assessed.Results.For IMRT lung cancer cases, GPT-Plan generated high-quality 
+      plans, demonstrating superior target coverage and homogeneity compared to ECHO 
+      while maintaining comparable or better OAR sparing. For VMAT cervical cancer 
+      cases, plan quality was comparable to a senior physicist and consistently 
+      superior to a junior physicist, particularly for OAR sparing. Retrieving 
+      historical plans significantly reduced the number of required optimization 
+      iterations for lung cases (p < 0.01) and yielded iteration counts comparable to 
+      those of the senior physicist for cervical cases (p = 0.313). Occasional LLM 
+      hallucinations have been mitigated by self-reflection mechanisms. One limitation 
+      was the inaccuracy of vision-based LLMs in interpreting dose 
+      images.Significance.This pioneering study demonstrates the feasibility of 
+      automating radiotherapy planning using LLM-powered agents for complex treatment 
+      decision-making tasks. While challenges remain in addressing LLM limitations, 
+      ongoing advancements hold potential for further refining and expanding GPT-Plan's 
+      capabilities.
+CI  - © 2025 Institute of Physics and Engineering in Medicine. All rights, including 
+      for text and data mining, AI training, and similar technologies, are reserved.
+FAU - Wang, Qingxin
+AU  - Wang Q
+AUID- ORCID: 0009-0001-9549-2321
+AD  - Department of Radiation Oncology, Tianjin Medical University Cancer Institute & 
+      Hospital, National Clinical Research Center for Cancer, Tianjin's Clinical 
+      Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, 
+      Tianjin 300060, People's Republic of China.
+AD  - School of Precision Instrument and Opto-Electronics Engineering, Tianjin 
+      University, Tianjin 300072, People's Republic of China.
+AD  - Department of Medical Oncology, Hetian District People's Hospital, Hetian, 
+      Xinjiang 848000, People's Republic of China.
+FAU - Wang, Zhongqiu
+AU  - Wang Z
+AD  - Department of Radiation Oncology, Tianjin Medical University Cancer Institute & 
+      Hospital, National Clinical Research Center for Cancer, Tianjin's Clinical 
+      Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, 
+      Tianjin 300060, People's Republic of China.
+FAU - Li, Minghua
+AU  - Li M
+AUID- ORCID: 0000-0001-9028-418X
+AD  - Department of Radiation Oncology (Maastro), GROW School for Oncology and 
+      Reproduction, Maastricht University Medical Centre+, Maastricht 6229 ET, The 
+      Netherlands.
+FAU - Ni, Xinye
+AU  - Ni X
+AUID- ORCID: 0000-0002-2402-9719
+AD  - Radiation Oncology Center, Affiliated Changzhou No. 2 People's Hospital of 
+      Nanjing Medical University, Changzhou, Jiangsu 213003, People's Republic of 
+      China.
+AD  - Center of Medical Physics, Nanjing Medical University, Changzhou, Jiangsu 213003, 
+      People's Republic of China.
+FAU - Tan, Rong
+AU  - Tan R
+AD  - Faculty of Business Information, Shanghai Business School, Shanghai 201499, 
+      People's Republic of China.
+FAU - Zhang, Wenwen
+AU  - Zhang W
+AD  - Department of Radiation Oncology, Tianjin Medical University Cancer Institute & 
+      Hospital, National Clinical Research Center for Cancer, Tianjin's Clinical 
+      Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, 
+      Tianjin 300060, People's Republic of China.
+FAU - Wubulaishan, Maitudi
+AU  - Wubulaishan M
+AD  - Department of Radiation Oncology, Tianjin Medical University Cancer Institute & 
+      Hospital, National Clinical Research Center for Cancer, Tianjin's Clinical 
+      Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, 
+      Tianjin 300060, People's Republic of China.
+AD  - Department of Medical Oncology, Hetian District People's Hospital, Hetian, 
+      Xinjiang 848000, People's Republic of China.
+FAU - Wang, Wei
+AU  - Wang W
+AD  - Department of Radiation Oncology, Tianjin Medical University Cancer Institute & 
+      Hospital, National Clinical Research Center for Cancer, Tianjin's Clinical 
+      Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, 
+      Tianjin 300060, People's Republic of China.
+FAU - Yuan, Zhiyong
+AU  - Yuan Z
+AD  - Department of Radiation Oncology, Tianjin Medical University Cancer Institute & 
+      Hospital, National Clinical Research Center for Cancer, Tianjin's Clinical 
+      Research Center for Cancer, Key Laboratory of Cancer Prevention and Therapy, 
+      Tianjin 300060, People's Republic of China.
+FAU - Zhang, Zhen
+AU  - Zhang Z
+AD  - Department of Radiation Oncology (Maastro), GROW School for Oncology and 
+      Reproduction, Maastricht University Medical Centre+, Maastricht 6229 ET, The 
+      Netherlands.
+AD  - Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy 
+      of Sciences, Hangzhou, Zhejiang 310022, People's Republic of China.
+FAU - Liu, Cong
+AU  - Liu C
+AUID- ORCID: 0000-0002-9796-1371
+AD  - Radiation Oncology Center, Affiliated Changzhou No. 2 People's Hospital of 
+      Nanjing Medical University, Changzhou, Jiangsu 213003, People's Republic of 
+      China.
+AD  - Center of Medical Physics, Nanjing Medical University, Changzhou, Jiangsu 213003, 
+      People's Republic of China.
+AD  - Faculty of Business Information, Shanghai Business School, Shanghai 201499, 
+      People's Republic of China.
+LA  - eng
+PT  - Journal Article
+DEP - 20250321
+PL  - England
+TA  - Phys Med Biol
+JT  - Physics in medicine and biology
+JID - 0401220
+SB  - IM
+MH  - *Radiotherapy Planning, Computer-Assisted/methods
+MH  - Humans
+MH  - Feasibility Studies
+MH  - Automation
+MH  - Radiotherapy, Intensity-Modulated
+MH  - Organs at Risk/radiation effects
+MH  - *Programming Languages
+MH  - Lung Neoplasms/radiotherapy
+MH  - Uterine Cervical Neoplasms/radiotherapy
+MH  - Radiotherapy Dosage
+MH  - Female
+MH  - Large Language Models
+OTO - NOTNLM
+OT  - artificial intelligence
+OT  - large language models
+OT  - multi-agent systems
+OT  - radiotherapy treatment auto-planning
+EDAT- 2025/03/13 00:33
+MHDA- 2025/03/21 20:03
+CRDT- 2025/03/12 19:03
+PHST- 2024/12/21 00:00 [received]
+PHST- 2025/03/12 00:00 [accepted]
+PHST- 2025/03/21 20:03 [medline]
+PHST- 2025/03/13 00:33 [pubmed]
+PHST- 2025/03/12 19:03 [entrez]
+AID - 10.1088/1361-6560/adbff1 [doi]
+PST - epublish
+SO  - Phys Med Biol. 2025 Mar 21;70(7). doi: 10.1088/1361-6560/adbff1.
+
+PMID- 40528892
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250620
+IS  - 2666-6758 (Electronic)
+IS  - 2666-6758 (Linking)
+VI  - 6
+IP  - 6
+DP  - 2025 Jun 2
+TI  - Foundation models and intelligent decision-making: Progress, challenges, and 
+      perspectives.
+PG  - 100948
+LID - 10.1016/j.xinn.2025.100948 [doi]
+LID - 100948
+AB  - Intelligent decision-making (IDM) is a cornerstone of artificial intelligence 
+      (AI) designed to automate or augment decision processes. Modern IDM paradigms 
+      integrate advanced frameworks to enable intelligent agents to make effective and 
+      adaptive choices and decompose complex tasks into manageable steps, such as AI 
+      agents and high-level reinforcement learning. Recent advances in multimodal 
+      foundation-based approaches unify diverse input modalities-such as vision, 
+      language, and sensory data-into a cohesive decision-making process. Foundation 
+      models (FMs) have become pivotal in science and industry, transforming 
+      decision-making and research capabilities. Their large-scale, multimodal 
+      data-processing abilities foster adaptability and interdisciplinary breakthroughs 
+      across fields such as healthcare, life sciences, and education. This survey 
+      examines IDM's evolution, advanced paradigms with FMs and their transformative 
+      impact on decision-making across diverse scientific and industrial domains, 
+      highlighting the challenges and opportunities in building efficient, adaptive, 
+      and ethical decision systems.
+CI  - © 2025 The Authors.
+FAU - Huang, Jincai
+AU  - Huang J
+AD  - College of Systems Engineering, National University of Defense Technology, 
+      Changsha 410073, China.
+AD  - Laboratory for Big Data and Decision, National University of Defense Technology, 
+      Changsha 410073, China.
+FAU - Xu, Yongjun
+AU  - Xu Y
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - Wang, Qi
+AU  - Wang Q
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - Wang, Qi Cheems
+AU  - Wang QC
+AD  - Department of Automation, Tsinghua University, Beijing 100084, China.
+FAU - Liang, Xingxing
+AU  - Liang X
+AD  - Laboratory for Big Data and Decision, National University of Defense Technology, 
+      Changsha 410073, China.
+FAU - Wang, Fei
+AU  - Wang F
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - Zhang, Zhao
+AU  - Zhang Z
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+FAU - Wei, Wei
+AU  - Wei W
+AD  - Huazhong University of Science and Technology, Wuhan 430074, China.
+FAU - Zhang, Boxuan
+AU  - Zhang B
+AD  - School of Automation, Beijing Institute of Technology, Beijing 100081, China.
+FAU - Huang, Libo
+AU  - Huang L
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+FAU - Chang, Jingru
+AU  - Chang J
+AD  - School of Information Science and Engineering, Dalian Polytechnic University, 
+      Dalian 116034, China.
+FAU - Ma, Liantao
+AU  - Ma L
+AD  - National Engineering Research Center for Software Engineering, Peking University, 
+      Beijing 100871, China.
+FAU - Ma, Ting
+AU  - Ma T
+AD  - Department of Oral Implantology, Peking University School and Hospital of 
+      Stomatology, Beijing 100081, China.
+FAU - Liang, Yuxuan
+AU  - Liang Y
+AD  - The Hong Kong University of Science and Technology (Guangzhou), Guangzhou 511453, 
+      China.
+FAU - Zhang, Jie
+AU  - Zhang J
+AD  - College of Information and Electrical Engineering, China Agricultural University, 
+      Beijing 100083, China.
+AD  - State Key Laboratory of Efficient Utilization of Agricultural Water Resources, 
+      Beijing 100083, China.
+FAU - Guo, Jian
+AU  - Guo J
+AD  - IDEA Research, International Digital Economy Academy, Shenzhen 518057, China.
+FAU - Jiang, Xuhui
+AU  - Jiang X
+AD  - IDEA Research, International Digital Economy Academy, Shenzhen 518057, China.
+FAU - Fan, Xinxin
+AU  - Fan X
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - An, Zhulin
+AU  - An Z
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - Li, Tingting
+AU  - Li T
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+FAU - Li, Xuefei
+AU  - Li X
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+FAU - Shao, Zezhi
+AU  - Shao Z
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+FAU - Qian, Tangwen
+AU  - Qian T
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+FAU - Sun, Tao
+AU  - Sun T
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+FAU - Diao, Boyu
+AU  - Diao B
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - Yang, Chuanguang
+AU  - Yang C
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+FAU - Yu, Chenqing
+AU  - Yu C
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+FAU - Wu, Yiqing
+AU  - Wu Y
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+FAU - Li, Mengxian
+AU  - Li M
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+FAU - Zhang, Haifeng
+AU  - Zhang H
+AD  - Institute of Automation, Chinese Academy of Sciences, Beijing 100190, China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+FAU - Zeng, Yongcheng
+AU  - Zeng Y
+AD  - Institute of Automation, Chinese Academy of Sciences, Beijing 100190, China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+FAU - Zhang, Zhicheng
+AU  - Zhang Z
+AD  - The State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute 
+      of Automation, Chinese Academy of Sciences, Beijing 100190, China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+FAU - Zhu, Zhengqiu
+AU  - Zhu Z
+AD  - College of Systems Engineering, National University of Defense Technology, 
+      Changsha 410073, China.
+FAU - Lv, Yiqin
+AU  - Lv Y
+AD  - College of Science, National University of Defense Technology, Changsha 410073, 
+      China.
+FAU - Li, Aming
+AU  - Li A
+AD  - Center for Systems and Control, College of Engineering, Peking University, 
+      Beijing 100871, China.
+AD  - Center for Multi-Agent Research, Institute for Artificial Intelligence, Peking 
+      University, Beijing 100871, China.
+FAU - Chen, Xu
+AU  - Chen X
+AD  - Gaoling School of Artificial Intelligence, Renmin University of China, Beijing 
+      100872, China.
+FAU - An, Bo
+AU  - An B
+AD  - College of Computing and Data Science, Nanyang Technological University, 
+      Singapore 639798, Singapore.
+FAU - Xiao, Wei
+AU  - Xiao W
+AD  - School of Automation, Beijing Institute of Technology, Beijing 100081, China.
+FAU - Bai, Chenguang
+AU  - Bai C
+AD  - School of Electrical Engineering, Chongqing University, Chongqing 400044, China.
+FAU - Mao, Yuxing
+AU  - Mao Y
+AD  - School of Electrical Engineering, Chongqing University, Chongqing 400044, China.
+FAU - Yin, Zhigang
+AU  - Yin Z
+AD  - School of Electrical Engineering, Chongqing University, Chongqing 400044, China.
+FAU - Gui, Sheng
+AU  - Gui S
+AD  - Department of Mathematics, The University of Hong Kong, Hong Kong SAR 999077, 
+      China.
+AD  - LSEC, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, 
+      Beijing 100190, China.
+FAU - Su, Wentao
+AU  - Su W
+AD  - School of Food Science and Technology, Dalian Polytechnic University, Dalian 
+      116034, China.
+FAU - Zhu, Yinghao
+AU  - Zhu Y
+AD  - National Engineering Research Center for Software Engineering, Peking University, 
+      Beijing 100871, China.
+FAU - Gao, Junyi
+AU  - Gao J
+AD  - Centre for Medical Informatics, University of Edinburgh, Edinburgh EH16 4UX, UK.
+AD  - Health Data Research UK, London NW1 2BE, UK.
+FAU - He, Xinyu
+AU  - He X
+AD  - Department of Stomatology, Peking Union Medical College Hospital, Chinese Academy 
+      of Medical Sciences and Peking Union Medical College, Beijing 100730, China.
+FAU - Li, Yizhou
+AU  - Li Y
+AD  - Department of Stomatology, Yuquan Hospital, School of Clinical Medicine, Tsinghua 
+      University, Beijing 100040, China.
+FAU - Jin, Guangyin
+AU  - Jin G
+AD  - National Innovative Institute of Defense Technology, Beijing 100091, China.
+FAU - Ao, Xiang
+AU  - Ao X
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - Zhai, Xuehao
+AU  - Zhai X
+AD  - Department of Civil and Environmental Engineering, Imperial College London, 
+      London SW7 2AZ, UK.
+FAU - Tan, Haoran
+AU  - Tan H
+AD  - College of Electrical and Information Engineering, Hunan University, Changsha 
+      410082, China.
+FAU - Yun, Lijun
+AU  - Yun L
+AD  - HUA-Innovation High-Tech (Hangzhou) Co., Ltd., Hangzhou 311100, China.
+FAU - Shi, Hongquan
+AU  - Shi H
+AD  - Dalian Naval Academy, Dalian 116018, China.
+FAU - Li, Jun
+AU  - Li J
+AD  - School of Computer Science, China University of Geosciences, Wuhan 430078, China.
+FAU - Fan, Changjun
+AU  - Fan C
+AD  - College of Systems Engineering, National University of Defense Technology, 
+      Changsha 410073, China.
+AD  - Laboratory for Big Data and Decision, National University of Defense Technology, 
+      Changsha 410073, China.
+FAU - Huang, Kuihua
+AU  - Huang K
+AD  - Laboratory for Big Data and Decision, National University of Defense Technology, 
+      Changsha 410073, China.
+FAU - Harrison, Ewen
+AU  - Harrison E
+AD  - Centre for Medical Informatics, University of Edinburgh, Edinburgh EH16 4UX, UK.
+FAU - Leung, Victor C M
+AU  - Leung VCM
+AD  - Shenzhen MSU-BIT University, Shenzhen 518172, China.
+AD  - Shenzhen University, Shenzhen 518060, China.
+AD  - The University of British Columbia, Vancouver, BC V6T 1Z4, Canada.
+FAU - Qiu, Sihang
+AU  - Qiu S
+AD  - College of Systems Engineering, National University of Defense Technology, 
+      Changsha 410073, China.
+FAU - Dong, Yanjie
+AU  - Dong Y
+AD  - Shenzhen MSU-BIT University, Shenzhen 518172, China.
+FAU - Zheng, Xiaolong
+AU  - Zheng X
+AD  - The State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute 
+      of Automation, Chinese Academy of Sciences, Beijing 100190, China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+FAU - Wang, Gang
+AU  - Wang G
+AD  - School of Automation, Beijing Institute of Technology, Beijing 100081, China.
+FAU - Zheng, Yu
+AU  - Zheng Y
+AD  - JD Technology & JD Intelligent Cities Research, Beijing 101111, China.
+FAU - Wang, Yuanzhuo
+AU  - Wang Y
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - University of Chinese Academy of Sciences, Beijing 100049, China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - Guo, Jiafeng
+AU  - Guo J
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - Wang, Lizhe
+AU  - Wang L
+AD  - School of Computer Science, China University of Geosciences, Wuhan 430078, China.
+FAU - Cheng, Xueqi
+AU  - Cheng X
+AD  - Institute of Computing Technology, Chinese Academy of Sciences, Beijing 100190, 
+      China.
+AD  - State Key Laboratory of AI Safety, Beijing 100190, China.
+FAU - Wang, Yaonan
+AU  - Wang Y
+AD  - College of Electrical and Information Engineering, Hunan University, Changsha 
+      410082, China.
+FAU - Yang, Shanlin
+AU  - Yang S
+AD  - School of Management, Hefei University of Technology, Hefei 230009, China.
+FAU - Fu, Mengyin
+AU  - Fu M
+AD  - Nanjing University of Science and Technology, Nanjing 210094, China.
+FAU - Fei, Aiguo
+AU  - Fei A
+AD  - School of Computer Science, National Pilot Software Engineering School, Beijing 
+      University of Posts and Telecommunications, Beijing 100876, China.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20250512
+PL  - United States
+TA  - Innovation (Camb)
+JT  - Innovation (Cambridge (Mass.))
+JID - 101771342
+PMC - PMC12169281
+OTO - NOTNLM
+OT  - agent
+OT  - artificial intelligence
+OT  - foundation models
+OT  - intelligent decision-making
+OT  - large language model
+COIS- The authors declare no competing interests.
+EDAT- 2025/06/18 06:25
+MHDA- 2025/06/18 06:26
+PMCR- 2025/05/12
+CRDT- 2025/06/18 05:25
+PHST- 2025/02/10 00:00 [received]
+PHST- 2025/05/08 00:00 [accepted]
+PHST- 2025/06/18 06:26 [medline]
+PHST- 2025/06/18 06:25 [pubmed]
+PHST- 2025/06/18 05:25 [entrez]
+PHST- 2025/05/12 00:00 [pmc-release]
+AID - S2666-6758(25)00151-1 [pii]
+AID - 100948 [pii]
+AID - 10.1016/j.xinn.2025.100948 [doi]
+PST - epublish
+SO  - Innovation (Camb). 2025 May 12;6(6):100948. doi: 10.1016/j.xinn.2025.100948. 
+      eCollection 2025 Jun 2.
+
+PMID- 40540846
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250905
+LR  - 20250905
+IS  - 1872-8952 (Electronic)
+IS  - 1388-2457 (Linking)
+VI  - 177
+DP  - 2025 Sep
+TI  - Agent-guided AI-powered interpretation and reporting of nerve conduction studies 
+      and EMG (INSPIRE).
+PG  - 2110792
+LID - S1388-2457(25)00644-3 [pii]
+LID - 10.1016/j.clinph.2025.2110792 [doi]
+AB  - OBJECTIVE: We aimed to create a tool for electrophysiologist enhancing and 
+      standardizing interpretation of neuromuscular electrodiagnostic tests (EDX) using 
+      state of the art generative AI technology. METHODS: We developed three model 
+      frameworks for interpreting and reporting EDX: (1) Base-LLM (large language 
+      model), employing one-shot inference; (2) INSPIRE (Agent-Guided AI-Powered 
+      Interpretation and Reporting of Nerve Conduction Studies and EMG), a multi-agent 
+      AI framework; and (3) INSPIRE-Lite, a cost-efficient version of INSPIRE. INSPIRE 
+      uses three agents integrating tools to read reference tables and long-context 
+      clinical neuromuscular textbook. Performance was evaluated using the AI-Generated 
+      EMG Report Score (AIGERS), a scoring system we developed. RESULTS: INSPIRE 
+      achieved an accuracy of 92.2 % for detecting normal versus abnormal tests, 
+      significantly outperforming the Base-LLM model, which achieved 62.6 % 
+      (p < 0.001). INSPIRE demonstrated significantly higher AIGERS scores overall and 
+      across the domains of finding, clinical diagnosis, and semantic concordance 
+      (p < 0.001). INSPIRE-Lite scored lower than INSPIRE in finding and clinical 
+      diagnosis (p = 0.001 and p = 0.004). CONCLUSION: Our model integrates variables 
+      like patient medical history, current complaints, and EDX findings to manage and 
+      interpret EMG. Demonstrating superior performance while addressing 
+      hallucinations, data overload, and aiding prioritization and standardization. 
+      SIGNIFICANCE: This model enables comprehensive analysis by integrating diverse 
+      clinical variables, enhancing diagnostic accuracy and efficiency of EDX reports.
+CI  - Copyright © 2025 International Federation of Clinical Neurophysiology. Published 
+      by Elsevier B.V. All rights reserved.
+FAU - Gorenshtein, Alon
+AU  - Gorenshtein A
+AD  - Department of Neurology, Rambam Health Care Campus, Haifa, Israel; Azrieli 
+      Faculty of Medicine, Bar-Ilan University, Safed, Israel; AI in Neurology 
+      Laboratory, Ruth and Bruce Rapaport Faculty of Medicine, Technion Institute of 
+      Technology, Haifa 3525408, Israel.
+FAU - Sorka, Moran
+AU  - Sorka M
+AD  - AI in Neurology Laboratory, Ruth and Bruce Rapaport Faculty of Medicine, Technion 
+      Institute of Technology, Haifa 3525408, Israel.
+FAU - Khateb, Mohamed
+AU  - Khateb M
+AD  - Department of Neurology, Rambam Health Care Campus, Haifa, Israel; Department of 
+      Neurology, University Health Network, University of Toronto, Toronto, Ontario, 
+      Canada.
+FAU - Aran, Dvir
+AU  - Aran D
+AD  - Faculty of Biology, Technion-Israel Institute of Technology, Haifa, Israel; The 
+      Taub Faculty of Computer Science, Technion-Israel Institute of Technology, Haifa, 
+      Israel.
+FAU - Shelly, Shahar
+AU  - Shelly S
+AD  - Department of Neurology, Rambam Health Care Campus, Haifa, Israel; AI in 
+      Neurology Laboratory, Ruth and Bruce Rapaport Faculty of Medicine, Technion 
+      Institute of Technology, Haifa 3525408, Israel; Department of Neurology, Mayo 
+      Clinic, Rochester, MN, United States. Electronic address: s_shelly@rmc.gov.il.
+LA  - eng
+PT  - Journal Article
+DEP - 20250615
+PL  - Netherlands
+TA  - Clin Neurophysiol
+JT  - Clinical neurophysiology : official journal of the International Federation of 
+      Clinical Neurophysiology
+JID - 100883319
+SB  - IM
+MH  - Humans
+MH  - *Electromyography/methods/standards
+MH  - *Neural Conduction/physiology
+MH  - *Electrodiagnosis/methods/standards
+MH  - *Artificial Intelligence
+MH  - Nerve Conduction Studies
+OTO - NOTNLM
+OT  - Artificial intelligence
+OT  - Electrodiagnostic study
+OT  - Electromyogram
+OT  - Large language models
+OT  - Multi AI agents
+OT  - Nerve conduction study
+OT  - Neurology
+OT  - Neuromuscular
+COIS- Declaration of competing interest The authors declare that they have no known 
+      competing financial interests or personal relationships that could have appeared 
+      to influence the work reported in this paper.
+EDAT- 2025/06/21 00:31
+MHDA- 2025/09/06 00:34
+CRDT- 2025/06/20 18:04
+PHST- 2025/02/08 00:00 [received]
+PHST- 2025/05/30 00:00 [revised]
+PHST- 2025/06/10 00:00 [accepted]
+PHST- 2025/09/06 00:34 [medline]
+PHST- 2025/06/21 00:31 [pubmed]
+PHST- 2025/06/20 18:04 [entrez]
+AID - S1388-2457(25)00644-3 [pii]
+AID - 10.1016/j.clinph.2025.2110792 [doi]
+PST - ppublish
+SO  - Clin Neurophysiol. 2025 Sep;177:2110792. doi: 10.1016/j.clinph.2025.2110792. Epub 
+      2025 Jun 15.
+
+PMID- 39146892
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20240912
+LR  - 20240912
+IS  - 2211-0356 (Electronic)
+IS  - 2211-0348 (Linking)
+VI  - 90
+DP  - 2024 Oct
+TI  - Generative artificial intelligence versus clinicians: Who diagnoses multiple 
+      sclerosis faster and with greater accuracy?
+PG  - 105791
+LID - S2211-0348(24)00368-7 [pii]
+LID - 10.1016/j.msard.2024.105791 [doi]
+AB  - BACKGROUND: Those receiving the diagnosis of multiple sclerosis (MS) over the 
+      next ten years will predominantly be part of Generation Z (Gen Z). Recent 
+      observations within our clinic suggest that younger people with MS utilize online 
+      generative artificial intelligence (AI) platforms for personalized medical advice 
+      prior to their first visit with a specialist in neuroimmunology. The use of such 
+      platforms is anticipated to increase given the technology driven nature, desire 
+      for instant communication, and cost-conscious nature of Gen Z. Our objective was 
+      to determine if ChatGPT (Generative Pre-trained Transformer) could diagnose MS in 
+      individuals earlier than their clinical timeline, and to assess if the accuracy 
+      differed based on age, sex, and race/ethnicity. METHODS: People with MS between 
+      18 and 59 years of age were studied. The clinical timeline for people diagnosed 
+      with MS was retrospectively identified and simulated using ChatGPT-3.5 (GPT-3.5). 
+      Chats were conducted using both actual and derivatives of their age, sex, and 
+      race/ethnicity to test diagnostic accuracy. A Kaplan-Meier survival curve was 
+      estimated for time to diagnosis, clustered by subject. The p-value testing for 
+      differences in time to diagnosis was accomplished using a general Wilcoxon test. 
+      Logistic regression (subject-specific intercept) was used to capture 
+      intra-subject correlation to test the accuracy prior to and after the inclusion 
+      of MRI data. RESULTS: The study cohort included 100 unique people with MS. Of 
+      those, 50 were members of Gen Z (38 female; 22 White; mean age at first symptom 
+      was 20.6 years (y) (standard deviation (SD)=2.2y)), and 50 were non-Gen Z (34 
+      female; 27 White; mean age at first symptom was 37.0y (SD=10.4y)). In addition, a 
+      total of 529 people that represented digital simulations of the original cohort 
+      of 100 people (333 female; 166 White; 136 Black/African American; 107 Asian; 120 
+      Hispanic, mean age at first symptom was 31.6y (SD=12.4y)) were generated allowing 
+      for 629 scripted conversations to be analyzed. The estimated median time to 
+      diagnosis in clinic was significantly longer at 0.35y (95% CI=[0.28, 0.48]) 
+      versus that by ChatGPT at 0.08y (95% CI=[0.04, 0.24]) (p<0.0001). There was no 
+      difference in the diagnostic accuracy between ages and by race/ethnicity prior to 
+      the inclusion of MRI data. However, prior to including the MRI data, males had a 
+      47% less likely chance of a correct diagnosis relative to females (p=0.05). 
+      Post-MRI data inclusion within GPT-3.5, the odds of an accurate diagnosis was 
+      4.0-fold greater for Gen Z participants, relative to non-Gen Z participants 
+      (p=0.01) with the diagnostic accuracy being 68% less in males relative to females 
+      (p=0.009), and 75% less for White subjects, relative to non-White subjects 
+      (p=0.0004). CONCLUSION: Although generative AI platforms enable rapid information 
+      access and are not principally designed for use in healthcare, an increase in use 
+      by Gen Z is anticipated. However, the obtained responses may not be generalizable 
+      to all users and bias may exist in select groups.
+CI  - Copyright © 2024 Elsevier B.V. All rights reserved.
+FAU - Patel, Mahi A
+AU  - Patel MA
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - Villalobos, Francisco
+AU  - Villalobos F
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - Shan, Kevin
+AU  - Shan K
+AD  - The University of Texas Southwestern Medical Center, School of Medicine, Dallas, 
+      Texas, USA.
+FAU - Tardo, Lauren M
+AU  - Tardo LM
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - Horton, Lindsay A
+AU  - Horton LA
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - Sguigna, Peter V
+AU  - Sguigna PV
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - Blackburn, Kyle M
+AU  - Blackburn KM
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - Munoz, Shanan B
+AU  - Munoz SB
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - Moog, Tatum M
+AU  - Moog TM
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - Smith, Alexander D
+AU  - Smith AD
+AD  - Texas Tech University Health Sciences Center, School of Medicine, Lubbock, Texas, 
+      USA.
+FAU - Burgess, Katy W
+AU  - Burgess KW
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - McCreary, Morgan
+AU  - McCreary M
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA.
+FAU - Okuda, Darin T
+AU  - Okuda DT
+AD  - The University of Texas Southwestern Medical Center, Department of Neurology, 
+      Neuroinnovation Program, Multiple Sclerosis & Neuroimmunology Imaging Program, 
+      Dallas, TX, USA; The University of Texas Southwestern Medical Center, Peter 
+      O'Donnell Jr. Brain Institute, Dallas, Texas, USA. Electronic address: 
+      darin.okuda@UTsouthwestern.edu.
+LA  - eng
+PT  - Journal Article
+DEP - 20240806
+PL  - Netherlands
+TA  - Mult Scler Relat Disord
+JT  - Multiple sclerosis and related disorders
+JID - 101580247
+SB  - IM
+MH  - Humans
+MH  - *Multiple Sclerosis/diagnosis
+MH  - Female
+MH  - Male
+MH  - Adult
+MH  - *Artificial Intelligence
+MH  - Middle Aged
+MH  - Young Adult
+MH  - Adolescent
+MH  - Retrospective Studies
+MH  - Time Factors
+MH  - Age Factors
+OTO - NOTNLM
+OT  - Artificial intelligence
+OT  - ChatGPT
+OT  - Diagnosis
+OT  - Generative AI
+OT  - Multiple sclerosis
+COIS- Declaration of competing interest M.P., F.V., K.S., K.B., T.M., A.S., K.B., and 
+      M.M. report no disclosures. L.T. received personal compensation for advisory 
+      services from EMD Serono. L.H. received personal compensation for consulting 
+      services from Biogen Inc. and EMD Serono. P.S. received personal compensation for 
+      consulting services from Genentech, EMD Serono, Horizon Therapeutics, and Bristol 
+      Myers Squibb and research support from Genentech and Clene Nanomedicine. S.M. 
+      reports personal compensation for consulting services from Horizon Therapeutics, 
+      Bristol Myers Squibb, Novartis, and TG Therapeutics and research support from 
+      Genentech. D.T.O. received personal compensation for consulting and advisory 
+      services from Biogen Inc., Eisai, EMD Serono, Genentech, Genzyme/Sanofi, Immunic 
+      Therapeutics, Moderna, RVL Pharmaceuticals, Inc., and Zenas BioPharma along with 
+      research support from EMD Serono/Merck and Novartis. D.T.O. has issued national 
+      and international patents along with pending patents related to other developed 
+      technologies. D.T.O. received royalties for intellectual property licensed by The 
+      Board of Regents of The University of Texas System. D.T.O. is the Founder of 
+      Revert Health Inc.
+EDAT- 2024/08/16 01:19
+MHDA- 2024/09/13 00:46
+CRDT- 2024/08/15 18:51
+PHST- 2024/03/20 00:00 [received]
+PHST- 2024/07/05 00:00 [revised]
+PHST- 2024/07/27 00:00 [accepted]
+PHST- 2024/09/13 00:46 [medline]
+PHST- 2024/08/16 01:19 [pubmed]
+PHST- 2024/08/15 18:51 [entrez]
+AID - S2211-0348(24)00368-7 [pii]
+AID - 10.1016/j.msard.2024.105791 [doi]
+PST - ppublish
+SO  - Mult Scler Relat Disord. 2024 Oct;90:105791. doi: 10.1016/j.msard.2024.105791. 
+      Epub 2024 Aug 6.
+
+PMID- 40849361
+OWN - NLM
+STAT- In-Process
+LR  - 20250828
+IS  - 2398-6352 (Electronic)
+IS  - 2398-6352 (Linking)
+VI  - 8
+IP  - 1
+DP  - 2025 Aug 24
+TI  - CARE-AD: a multi-agent large language model framework for Alzheimer's disease 
+      prediction using longitudinal clinical notes.
+PG  - 541
+LID - 10.1038/s41746-025-01940-4 [doi]
+LID - 541
+AB  - Large language models (LLMs) have shown promising capabilities across diverse 
+      domains, yet their application to complex clinical prediction tasks remains 
+      limited. In this study, we present CARE-AD (Collaborative Analysis and Risk 
+      Evaluation for Alzheimer's Disease), a multi-agent LLM-based framework for 
+      forecasting Alzheimer's disease (AD) onset by analyzing longitudinal electronic 
+      health record (EHR) notes. CARE-AD assigns specialized LLM agents to extract 
+      signs and symptoms relevant to AD and conduct domain-specific 
+      evaluations-emulating a collaborative diagnostic process. In a retrospective 
+      evaluation, CARE-AD achieved higher accuracy (0.53 vs. 0.26-0.45) than baseline 
+      single-model approaches in predicting AD risk 10 years prior to the first 
+      recorded diagnosis code. These findings highlight the feasibility of using 
+      multi-agent LLM systems to support early risk assessment for AD and motivate 
+      further research on their integration into clinical decision support workflows.
+CI  - © 2025. This is a U.S. Government work and not under copyright protection in the 
+      US; foreign copyright protection may apply.
+FAU - Li, Rumeng
+AU  - Li R
+AD  - Manning College of Information & Computer Sciences, University of Massachusetts 
+      Amherst, Amherst, MA, USA.
+AD  - Center for Health Organization & Implementation Research, VA Bedford Health Care 
+      System, Bedford, MA, USA.
+FAU - Wang, Xun
+AU  - Wang X
+AD  - Microsoft Corporation, Redmond, WA, USA.
+FAU - Berlowitz, Dan
+AU  - Berlowitz D
+AD  - Center for Health Organization & Implementation Research, VA Bedford Health Care 
+      System, Bedford, MA, USA.
+AD  - Department of Public Health, University of Massachusetts Lowell, Lowell, MA, USA.
+AD  - Center of Biomedical and Health Research in Data Sciences, University of 
+      Massachusetts Lowell, Lowell, MA, USA.
+FAU - Mez, Jesse
+AU  - Mez J
+AD  - Chobanian & Avedisian School of Medicine, Boston University, Boston, MA, USA.
+FAU - Lin, Honghuang
+AU  - Lin H
+AD  - Department of Medicine, UMass Chan Medical School, Worcester, MA, USA.
+FAU - Yu, Hong
+AU  - Yu H
+AD  - Manning College of Information & Computer Sciences, University of Massachusetts 
+      Amherst, Amherst, MA, USA. hong_yu@uml.edu.
+AD  - Center for Health Organization & Implementation Research, VA Bedford Health Care 
+      System, Bedford, MA, USA. hong_yu@uml.edu.
+AD  - Center of Biomedical and Health Research in Data Sciences, University of 
+      Massachusetts Lowell, Lowell, MA, USA. hong_yu@uml.edu.
+AD  - Miner School of Computer and Information Sciences, University of Massachusetts 
+      Lowell, Lowell, MA, USA. hong_yu@uml.edu.
+LA  - eng
+GR  - R01 AG080670/AG/NIA NIH HHS/United States
+GR  - R01AG080670/National Institute on Aging of the National Institutes of Health/
+PT  - Journal Article
+DEP - 20250824
+PL  - England
+TA  - NPJ Digit Med
+JT  - NPJ digital medicine
+JID - 101731738
+PMC - PMC12375024
+COIS- Competing interests: The authors declare no competing interests.
+EDAT- 2025/08/26 04:46
+MHDA- 2025/08/26 04:46
+PMCR- 2025/08/24
+CRDT- 2025/08/23 23:19
+PHST- 2025/02/25 00:00 [received]
+PHST- 2025/08/06 00:00 [accepted]
+PHST- 2025/08/26 04:46 [medline]
+PHST- 2025/08/26 04:46 [pubmed]
+PHST- 2025/08/23 23:19 [entrez]
+PHST- 2025/08/24 00:00 [pmc-release]
+AID - 10.1038/s41746-025-01940-4 [pii]
+AID - 1940 [pii]
+AID - 10.1038/s41746-025-01940-4 [doi]
+PST - epublish
+SO  - NPJ Digit Med. 2025 Aug 24;8(1):541. doi: 10.1038/s41746-025-01940-4.
+
+PMID- 40909853
+OWN - NLM
+STAT- In-Process
+LR  - 20250909
+DP  - 2025 Aug 26
+TI  - AI Agents in Clinical Medicine: A Systematic Review.
+LID - 2025.08.22.25334232 [pii]
+LID - 10.1101/2025.08.22.25334232 [doi]
+AB  - BACKGROUND: AI agents built on large language models (LLMs) can plan tasks, use 
+      external tools, and coordinate with other agents. Unlike standard LLMs, agents 
+      can execute multi-step processes, access real-time clinical information, and 
+      integrate multiple data sources. There has been interest in using such agents for 
+      clinical and administrative tasks, however, there is limited knowledge on their 
+      performance and whether multi-agent systems function better than a single agent 
+      for healthcare tasks. PURPOSE: To evaluate the performance of AI agents in 
+      healthcare, compare AI agent systems vs. standard LLMs and catalog the tools used 
+      for task completion. DATA SOURCES: PubMed, Web of Science, and Scopus from 
+      October 1, 2022, through August 5, 2025. STUDY SELECTION: Peer-reviewed studies 
+      implementing AI agents for clinical tasks with quantitative performance 
+      comparisons. DATA EXTRACTION: Two reviewers (A.G., M.O.) independently extracted 
+      data on architectures, performance metrics, and clinical applications. 
+      Discrepancies were resolved by discussion, with a third reviewer (E.K.) consulted 
+      when consensus could not be reached. DATA SYNTHESIS: Twenty studies met inclusion 
+      criteria. Across studies, all agent systems outperformed their baseline LLMs in 
+      accuracy performance. Improvements ranged from small gains to increases of over 
+      60 percentage points, with a median improvement of 53 percentage points in 
+      single-agent tool-calling studies. These systems were particularly effective for 
+      discrete tasks such as medication dosing and evidence retrieval. Multi-agent 
+      systems showed optimal performance with up to 5 agents, and their effectiveness 
+      was particularly pronounced when dealing with highly complex tasks. The highest 
+      performance boost occurred when the complexity of the AI agent framework aligned 
+      with that of the task. LIMITATIONS: Heterogeneous outcomes precluded quantitative 
+      meta-analysis. Several studies relied on synthetic data, limiting 
+      generalizability. CONCLUSIONS: AI agents consistently improve clinical task 
+      performance of Base-LLMs when architecture matches task complexity. Our analysis 
+      indicates a step-change over base-LLMs, with AI agents opening previously 
+      inaccessible domains. Future efforts should be based on prospective, multi-center 
+      trials using real-world data to determine safety, task matched and 
+      cost-effectiveness. PRIMARY FUNDING SOURCE: This work was supported in part 
+      through the computational and data resources and staff expertise provided by 
+      Scientific Computing and Data at the Icahn School of Medicine at Mount Sinai and 
+      supported by the Clinical and Translational Science Awards (CTSA) grant 
+      UL1TR004419 from the National Center for Advancing Translational Sciences. 
+      Research reported in this publication was also supported by the Office of 
+      Research Infrastructure of the National Institutes of Health under award number 
+      S10OD026880 and S10OD030463. The content is solely the responsibility of the 
+      authors and does not necessarily represent the official views of the National 
+      Institutes of Health. REGISTRATION: PROSPERO CRD420251120318.
+FAU - Gorenshtein, Alon
+AU  - Gorenshtein A
+AUID- ORCID: 0009-0000-7542-8608
+AD  - The Windreich Department of Artificial Intelligence and Human Health, Mount Sinai 
+      Medical Center, NY, USA.
+AD  - The Hasso Plattner Institute for Digital Health at Mount Sinai, Mount Sinai 
+      Health System, NY, USA.
+FAU - Omar, Mahmud
+AU  - Omar M
+AUID- ORCID: 0009-0001-0438-0827
+AD  - The Windreich Department of Artificial Intelligence and Human Health, Mount Sinai 
+      Medical Center, NY, USA.
+AD  - The Hasso Plattner Institute for Digital Health at Mount Sinai, Mount Sinai 
+      Health System, NY, USA.
+FAU - Glicksberg, Benjamin S
+AU  - Glicksberg BS
+AUID- ORCID: 0000-0003-4515-8090
+AD  - The Windreich Department of Artificial Intelligence and Human Health, Mount Sinai 
+      Medical Center, NY, USA.
+AD  - The Hasso Plattner Institute for Digital Health at Mount Sinai, Mount Sinai 
+      Health System, NY, USA.
+FAU - Nadkarni, Girish N
+AU  - Nadkarni GN
+AUID- ORCID: 0000-0001-6319-4314
+AD  - The Windreich Department of Artificial Intelligence and Human Health, Mount Sinai 
+      Medical Center, NY, USA.
+AD  - The Hasso Plattner Institute for Digital Health at Mount Sinai, Mount Sinai 
+      Health System, NY, USA.
+FAU - Klang, Eyal
+AU  - Klang E
+AUID- ORCID: 0000-0002-4567-3108
+AD  - The Windreich Department of Artificial Intelligence and Human Health, Mount Sinai 
+      Medical Center, NY, USA.
+AD  - The Hasso Plattner Institute for Digital Health at Mount Sinai, Mount Sinai 
+      Health System, NY, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Preprint
+DEP - 20250826
+PL  - United States
+TA  - medRxiv
+JT  - medRxiv : the preprint server for health sciences
+JID - 101767986
+PMC - PMC12407621
+OTO - NOTNLM
+OT  - AI
+OT  - AI agent
+OT  - Agentic AI
+OT  - Large language model
+OT  - systematic review
+COIS- Competing interests. The authors declare that they have no competing interests.
+EDAT- 2025/09/05 06:35
+MHDA- 2025/09/05 06:35
+PMCR- 2025/09/03
+CRDT- 2025/09/05 05:11
+PHST- 2025/09/05 06:35 [pubmed]
+PHST- 2025/09/05 06:35 [medline]
+PHST- 2025/09/05 05:11 [entrez]
+PHST- 2025/09/03 00:00 [pmc-release]
+AID - 2025.08.22.25334232 [pii]
+AID - 10.1101/2025.08.22.25334232 [doi]
+PST - epublish
+SO  - medRxiv [Preprint]. 2025 Aug 26:2025.08.22.25334232. doi: 
+      10.1101/2025.08.22.25334232.
+
+PMID- 40504403
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250612
+LR  - 20250617
+IS  - 1573-689X (Electronic)
+IS  - 0148-5598 (Print)
+IS  - 0148-5598 (Linking)
+VI  - 49
+IP  - 1
+DP  - 2025 Jun 12
+TI  - Large Language Models and the Analyses of Adherence to Reporting Guidelines in 
+      Systematic Reviews and Overviews of Reviews (PRISMA 2020 and PRIOR).
+PG  - 80
+LID - 10.1007/s10916-025-02212-0 [doi]
+LID - 80
+AB  - In the context of Evidence-Based Practice (EBP), Systematic Reviews (SRs), 
+      Meta-Analyses (MAs) and overview of reviews have become cornerstones for the 
+      synthesis of research findings. The Preferred Reporting Items for Systematic 
+      Reviews and Meta-Analyses (PRISMA) 2020 and Preferred Reporting Items for 
+      Overviews of Reviews (PRIOR) statements have become major reporting guidelines 
+      for SRs/MAs and for overviews of reviews, respectively. In recent years, advances 
+      in Generative Artificial Intelligence (genAI) have been proposed as a potential 
+      major paradigm shift in scientific research. The main aim of this research was to 
+      examine the performance of four LLMs for the analysis of adherence to PRISMA 2020 
+      and PRIOR, in a sample of 20 SRs and 20 overviews of reviews. We tested the free 
+      versions of four commonly used LLMs: ChatGPT (GPT-4o), DeepSeek (V3), Gemini (2.0 
+      Flash) and Qwen (2.5 Max). Adherence to PRISMA 2020 and PRIOR was compared with 
+      scores defined previously by human experts, using several statistical tests. In 
+      our results, all the four LLMs showed a low performance for the analysis of 
+      adherence to PRISMA 2020, overestimating the percentage of adherence (from 23 to 
+      30%). For PRIOR, the LLMs presented lower differences in the estimation of 
+      adherence (from 6 to 14%) and ChatGPT showed a performance similar to human 
+      experts. This is the first report of the performance of four commonly used LLMs 
+      for the analysis of adherence to PRISMA 2020 and PRIOR. Future studies of 
+      adherence to other reporting guidelines will be helpful in health sciences 
+      research.
+CI  - © 2025. The Author(s).
+FAU - Forero, Diego A
+AU  - Forero DA
+AD  - School of Health and Sport Sciences, Fundación Universitaria del Área Andina, 
+      Bogotá, Colombia. dforero41@areandina.edu.co.
+FAU - Abreu, Sandra E
+AU  - Abreu SE
+AD  - Psychology Program, Fundación Universitaria del Área Andina, Medellín, Colombia.
+FAU - Tovar, Blanca E
+AU  - Tovar BE
+AD  - Nursing Program, School of Health and Sport Sciences, Fundación Universitaria del 
+      Área Andina, Bogotá, Colombia.
+FAU - Oermann, Marilyn H
+AU  - Oermann MH
+AD  - Duke University School of Nursing, Durham, NC, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20250612
+PL  - United States
+TA  - J Med Syst
+JT  - Journal of medical systems
+JID - 7806056
+SB  - IM
+MH  - Humans
+MH  - *Guideline Adherence/statistics & numerical data
+MH  - *Systematic Reviews as Topic/standards
+MH  - Meta-Analysis as Topic
+MH  - Artificial Intelligence
+MH  - *Guidelines as Topic
+MH  - Large Language Models
+PMC - PMC12162794
+OTO - NOTNLM
+OT  - Evidence-based practice
+OT  - Generative artificial intelligence
+OT  - Meta-research
+OT  - Overview of reviews
+OT  - Reporting guidelines
+OT  - Systematic reviews
+OT  - Umbrella reviews
+COIS- Declarations. Research Involving Human Participants and/or Animals: This 
+      manuscript describes only computational analyses and did not describe research 
+      involving human participants or animal models. Declaration of generative AI in 
+      Scientific Writing: No generative AI tools were used for scientific writing. 
+      Competing Interests: The authors declare no competing interests.
+EDAT- 2025/06/12 12:32
+MHDA- 2025/06/12 12:33
+PMCR- 2025/06/12
+CRDT- 2025/06/12 11:14
+PHST- 2025/03/28 00:00 [received]
+PHST- 2025/05/29 00:00 [accepted]
+PHST- 2025/06/12 12:33 [medline]
+PHST- 2025/06/12 12:32 [pubmed]
+PHST- 2025/06/12 11:14 [entrez]
+PHST- 2025/06/12 00:00 [pmc-release]
+AID - 10.1007/s10916-025-02212-0 [pii]
+AID - 2212 [pii]
+AID - 10.1007/s10916-025-02212-0 [doi]
+PST - epublish
+SO  - J Med Syst. 2025 Jun 12;49(1):80. doi: 10.1007/s10916-025-02212-0.
+
+PMID- 39725770
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20241226
+LR  - 20250114
+IS  - 1573-689X (Electronic)
+IS  - 0148-5598 (Linking)
+VI  - 48
+IP  - 1
+DP  - 2024 Dec 27
+TI  - Applications and Future Prospects of Medical LLMs: A Survey Based on the M-KAT 
+      Conceptual Framework.
+PG  - 112
+LID - 10.1007/s10916-024-02132-5 [doi]
+AB  - The success of large language models (LLMs) in general areas have sparked a wave 
+      of research into their applications in the medical field. However, enhancing the 
+      medical professionalism of these models remains a major challenge. This study 
+      proposed a novel model training theoretical framework, the M-KAT framework, which 
+      integrated domain-specific training methods for LLMs with the unique 
+      characteristics of the medical discipline. This framework aimed to improve the 
+      medical professionalism of the models from three perspectives: general knowledge 
+      acquisition, specialized skill development, and alignment with clinical thinking. 
+      This study summarized the outcomes of medical LLMs across four tasks: clinical 
+      diagnosis and treatment, medical question answering, medical research, and health 
+      management. Using the M-KAT framework, we analyzed the contribution to 
+      enhancement of professionalism of models through different training stages. At 
+      the same time, for some of the potential risks associated with medical LLMs, 
+      targeted solutions can be achieved through pre-training, SFT, and model alignment 
+      based on cultivated professional capabilities. Additionally, this study 
+      identified main directions for future research on medical LLMs: advancing 
+      professional evaluation datasets and metrics tailored to the needs of medical 
+      tasks, conducting in-depth studies on medical multimodal large language models 
+      (MLLMs) capable of integrating diverse data types, and exploring the forms of 
+      medical agents and multi-agent frameworks that can interact with real healthcare 
+      environments and support clinical decision-making. It is hoped that predictions 
+      of work can provide a reference for subsequent research.
+CI  - © 2024. The Author(s), under exclusive licence to Springer Science+Business 
+      Media, LLC, part of Springer Nature.
+FAU - Chang, Ying
+AU  - Chang Y
+AD  - School of Basic Medical Sciences, Zhejiang Chinese Medical University, 548 Binwen 
+      Road, Binjiang District, Hangzhou, 310053, China.
+FAU - Yin, Jian-Ming
+AU  - Yin JM
+AD  - School of Basic Medical Sciences, Zhejiang Chinese Medical University, 548 Binwen 
+      Road, Binjiang District, Hangzhou, 310053, China.
+FAU - Li, Jian-Min
+AU  - Li JM
+AD  - Gancao Doctor Chinese Medicine Artificial Intelligence Joint Engineering Center, 
+      Zhejiang Chinese Medical University, Zhejiang Chinese Medical University, 
+      Hangzhou, China.
+FAU - Liu, Chang
+AU  - Liu C
+AD  - School of Basic Medical Sciences, Zhejiang Chinese Medical University, 548 Binwen 
+      Road, Binjiang District, Hangzhou, 310053, China.
+AD  - Gancao Doctor Chinese Medicine Artificial Intelligence Joint Engineering Center, 
+      Zhejiang Chinese Medical University, Zhejiang Chinese Medical University, 
+      Hangzhou, China.
+AD  - Breast Disease Specialist Hospital of Guangdong Provincial Hospital of Chinese 
+      Medicine, Guangdong Provincial Hospital of Chinese Medicine, Guangzhou, China.
+FAU - Cao, Ling-Yong
+AU  - Cao LY
+AD  - School of Basic Medical Sciences, Zhejiang Chinese Medical University, 548 Binwen 
+      Road, Binjiang District, Hangzhou, 310053, China. caolingyong@163.com.
+FAU - Lin, Shu-Yuan
+AU  - Lin SY
+AD  - School of Basic Medical Sciences, Zhejiang Chinese Medical University, 548 Binwen 
+      Road, Binjiang District, Hangzhou, 310053, China. lin_shuyuan@foxmail.com.
+AD  - Gancao Doctor Chinese Medicine Artificial Intelligence Joint Engineering Center, 
+      Zhejiang Chinese Medical University, Zhejiang Chinese Medical University, 
+      Hangzhou, China. lin_shuyuan@foxmail.com.
+LA  - eng
+GR  - 2023014543/the Joint Major Project co-sponsored by the Bureau of Science and 
+      Technology of the National Administration of Traditional Chinese Medicine and the 
+      Zhejiang Provincial Administration of Traditional Chinese Medicine/
+GR  - 2022ZZ010/the Key Research Project in Traditional Chinese Medicine of Zhejiang 
+      Province/
+GR  - 2020-HT-837/the Zhejiang University of Chinese Medicine Horizontal 
+      (Enterprise-related) Project/
+PT  - Journal Article
+PT  - Review
+DEP - 20241227
+PL  - United States
+TA  - J Med Syst
+JT  - Journal of medical systems
+JID - 7806056
+SB  - IM
+MH  - *Deep Learning/trends
+MH  - *Medicine/trends
+OTO - NOTNLM
+OT  - Agent
+OT  - Large language model
+OT  - Medicine
+OT  - Multimodal
+COIS- Declarations. Informed Consent: Not applicable. Ethics Approval: Not applicable. 
+      Competing Interests: The authors declare no competing interests.
+EDAT- 2024/12/27 00:20
+MHDA- 2024/12/27 00:21
+CRDT- 2024/12/26 23:16
+PHST- 2024/09/16 00:00 [received]
+PHST- 2024/12/10 00:00 [accepted]
+PHST- 2024/12/27 00:21 [medline]
+PHST- 2024/12/27 00:20 [pubmed]
+PHST- 2024/12/26 23:16 [entrez]
+AID - 10.1007/s10916-024-02132-5 [pii]
+AID - 10.1007/s10916-024-02132-5 [doi]
+PST - epublish
+SO  - J Med Syst. 2024 Dec 27;48(1):112. doi: 10.1007/s10916-024-02132-5.
+
+PMID- 39832364
+OWN - NLM
+STAT- In-Process
+LR  - 20250206
+IS  - 1438-8871 (Electronic)
+IS  - 1439-4456 (Print)
+IS  - 1438-8871 (Linking)
+VI  - 27
+DP  - 2025 Jan 20
+TI  - Advantages and Inconveniences of a Multi-Agent Large Language Model System to 
+      Mitigate Cognitive Biases in Diagnostic Challenges.
+PG  - e69742
+LID - 10.2196/69742 [doi]
+LID - e69742
+FAU - Bousquet, Cedric
+AU  - Bousquet C
+AUID- ORCID: 0000-0001-9775-2476
+AD  - Laboratory of Medical Informatics and Knowledge Engineering in e-Health, Inserm, 
+      Sorbonne University, Paris, France.
+AD  - Public Health and Medical Information Unit, Saint-Étienne University Hospital 
+      Center, Saint-Etienne, France.
+FAU - Beltramin, Divà
+AU  - Beltramin D
+AUID- ORCID: 0000-0001-8498-6150
+AD  - Medical Information Department, Civil Hospices of Lyon, Lyon, France.
+LA  - eng
+PT  - Journal Article
+DEP - 20250120
+PL  - Canada
+TA  - J Med Internet Res
+JT  - Journal of medical Internet research
+JID - 100959882
+SB  - IM
+CON - J Med Internet Res. 26:e59439.
+PMC - PMC11791434
+OTO - NOTNLM
+OT  - clinical decision-making
+OT  - cognition
+OT  - cognitive bias
+OT  - diagnostic errors
+OT  - generative artificial intelligence
+OT  - large language model
+OT  - multi-agent system
+COIS- Conflicts of Interest: None declared.
+EDAT- 2025/01/20 22:55
+MHDA- 2025/01/20 22:55
+PMCR- 2025/01/20
+CRDT- 2025/01/20 16:53
+PHST- 2024/12/06 00:00 [received]
+PHST- 2024/12/11 00:00 [accepted]
+PHST- 2025/01/20 22:55 [medline]
+PHST- 2025/01/20 22:55 [pubmed]
+PHST- 2025/01/20 16:53 [entrez]
+PHST- 2025/01/20 00:00 [pmc-release]
+AID - v27i1e69742 [pii]
+AID - 10.2196/69742 [doi]
+PST - epublish
+SO  - J Med Internet Res. 2025 Jan 20;27:e69742. doi: 10.2196/69742.
+
+PMID- 40313300
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250527
+DP  - 2025 May 6
+TI  - Automating Evaluation of AI Text Generation in Healthcare with a Large Language 
+      Model (LLM)-as-a-Judge.
+LID - 2025.04.22.25326219 [pii]
+LID - 10.1101/2025.04.22.25326219 [doi]
+AB  - Electronic Health Records (EHRs) store vast amounts of clinical information that 
+      are difficult for healthcare providers to summarize and synthesize relevant 
+      details to their practice. To reduce cognitive load on providers, generative AI 
+      with Large Language Models have emerged to automatically summarize patient 
+      records into clear, actionable insights and offload the cognitive burden for 
+      providers. However, LLM summaries need to be precise and free from errors, making 
+      evaluations on the quality of the summaries necessary. While human experts are 
+      the gold standard for evaluations, their involvement is time-consuming and 
+      costly. Therefore, we introduce and validate an automated method for evaluating 
+      real-world EHR multi-document summaries using an LLM as the evaluator, referred 
+      to as LLM-as-a-Judge. Benchmarking against the validated Provider Documentation 
+      Summarization Quality Instrument (PDSQI)-9 for human evaluation, our 
+      LLM-as-a-Judge framework demonstrated strong inter-rater reliability with human 
+      evaluators. GPT-o3-mini achieved the highest intraclass correlation coefficient 
+      of 0.818 (95% CI 0.772, 0.854), with a median score difference of 0 from human 
+      evaluators, and completes evaluations in just 22 seconds. Overall, the reasoning 
+      models excelled in inter-rater reliability, particularly in evaluations that 
+      require advanced reasoning and domain expertise, outperforming non-reasoning 
+      models, those trained on the task, and multi-agent workflows. Cross-task 
+      validation on the Problem Summarization task similarly confirmed high 
+      reliability. By automating high-quality evaluations, medical LLM-as-a-Judge 
+      offers a scalable, efficient solution to rapidly identify accurate and safe 
+      AI-generated summaries in healthcare settings.
+FAU - Croxford, Emma
+AU  - Croxford E
+AUID- ORCID: 0009-0001-9117-7009
+AD  - Department of Biostatistics and Medical Informatics, University of Wisconsin, 
+      Madison, USA.
+FAU - Gao, Yanjun
+AU  - Gao Y
+AUID- ORCID: 0000-0002-9341-7360
+AD  - Department of Biomedical Informatics, University of Colorado - Anschutz Medical, 
+      Aurora, USA.
+FAU - First, Elliot
+AU  - First E
+AD  - Epic Systems, Verona, USA.
+FAU - Pellegrino, Nicholas
+AU  - Pellegrino N
+AD  - Epic Systems, Verona, USA.
+FAU - Schnier, Miranda
+AU  - Schnier M
+AD  - Epic Systems, Verona, USA.
+FAU - Caskey, John
+AU  - Caskey J
+AUID- ORCID: 0000-0001-5665-524X
+AD  - Department of Medicine, University of Wisconsin, Madison, USA.
+FAU - Oguss, Madeline
+AU  - Oguss M
+AD  - Department of Medicine, University of Wisconsin, Madison, USA.
+FAU - Wills, Graham
+AU  - Wills G
+AUID- ORCID: 0009-0005-3284-873X
+AD  - UW Health, Madison, USA.
+FAU - Chen, Guanhua
+AU  - Chen G
+AD  - Department of Biostatistics and Medical Informatics, University of Wisconsin, 
+      Madison, USA.
+FAU - Dligach, Dmitriy
+AU  - Dligach D
+AUID- ORCID: 0000-0002-2585-2707
+AD  - Department of Medicine, University of Wisconsin, Madison, USA.
+AD  - Department of Computer Science, Loyola University, Chicago, USA.
+FAU - Churpek, Matthew M
+AU  - Churpek MM
+AUID- ORCID: 0000-0002-4030-5250
+AD  - Department of Medicine, University of Wisconsin, Madison, USA.
+AD  - Department of Biostatistics and Medical Informatics, University of Wisconsin, 
+      Madison, USA.
+AD  - UW Health, Madison, USA.
+FAU - Mayampurath, Anoop
+AU  - Mayampurath A
+AUID- ORCID: 0000-0002-3010-6960
+AD  - Department of Medicine, University of Wisconsin, Madison, USA.
+AD  - Department of Biostatistics and Medical Informatics, University of Wisconsin, 
+      Madison, USA.
+FAU - Liao, Frank
+AU  - Liao F
+AD  - UW Health, Madison, USA.
+AD  - BerbeeWalsh Department of Emergency Medicine, University of Wisconsin, Madison, 
+      USA.
+FAU - Goswami, Cherodeep
+AU  - Goswami C
+AD  - UW Health, Madison, USA.
+FAU - Wong, Karen K
+AU  - Wong KK
+AD  - Epic Systems, Verona, USA.
+AD  - UW Health, Madison, USA.
+FAU - Patterson, Brian W
+AU  - Patterson BW
+AD  - UW Health, Madison, USA.
+AD  - BerbeeWalsh Department of Emergency Medicine, University of Wisconsin, Madison, 
+      USA.
+FAU - Afshar, Majid
+AU  - Afshar M
+AD  - UW Health, Madison, USA.
+AD  - Department of Medicine, University of Wisconsin, Madison, USA.
+LA  - eng
+GR  - R00 LM014308/LM/NLM NIH HHS/United States
+GR  - R01 LM012973/LM/NLM NIH HHS/United States
+GR  - T15 LM007359/LM/NLM NIH HHS/United States
+PT  - Journal Article
+PT  - Preprint
+DEP - 20250506
+PL  - United States
+TA  - medRxiv
+JT  - medRxiv : the preprint server for health sciences
+JID - 101767986
+PMC - PMC12045442
+COIS- Competing Interests Statement The authors have no competing interests to declare.
+EDAT- 2025/05/02 11:06
+MHDA- 2025/05/02 11:07
+PMCR- 2025/05/12
+CRDT- 2025/05/02 04:23
+PHST- 2025/05/02 11:06 [pubmed]
+PHST- 2025/05/02 11:07 [medline]
+PHST- 2025/05/02 04:23 [entrez]
+PHST- 2025/05/12 00:00 [pmc-release]
+AID - 2025.04.22.25326219 [pii]
+AID - 10.1101/2025.04.22.25326219 [doi]
+PST - epublish
+SO  - medRxiv [Preprint]. 2025 May 6:2025.04.22.25326219. doi: 
+      10.1101/2025.04.22.25326219.
+
+PMID- 34107775
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20211025
+LR  - 20240110
+IS  - 2326-5108 (Electronic)
+IS  - 2326-5094 (Print)
+IS  - 2326-5094 (Linking)
+VI  - 19
+IP  - 5
+DP  - 2021 Sep-Oct
+TI  - US Ventilator Allocation and Patient Triage Policies in Anticipation of the 
+      COVID-19 Surge.
+PG  - 459-467
+LID - 10.1089/hs.2020.0166 [doi]
+AB  - Before the predicted March 2020 surge of COVID-19, US healthcare organizations 
+      were charged with developing resource allocation policies. We assessed policy 
+      preparedness and substantive triage criteria within existing policies using a 
+      cross-sectional survey distributed to public health personnel and healthcare 
+      providers between March 23 and April 23, 2020. Personnel and providers from 68 
+      organizations from 34 US states responded. While half of the organizations did 
+      not yet have formal allocation policies, all but 4 were in the process of 
+      developing policies. Using manual abstraction and natural language processing, we 
+      summarize the origins and features of the policies. Most policies included 
+      objective triage criteria, specified inapplicable criteria, separated triage and 
+      clinical decision making, detailed reassessment plans, offered an appeals 
+      process, and addressed palliative care. All but 1 policy referenced a sequential 
+      organ failure assessment score as a triage criterion, and 10 policies 
+      categorically excluded patients. Six policies were almost identical, tracing 
+      their origins to influenza planning. This sample of policies reflects 
+      organizational strategies of exemplar-based policy development and the use of 
+      objective criteria in triage decisions, either before or instead of clinical 
+      judgment, to support ethical distribution of resources. Future guidance is 
+      warranted on how to adapt policies across disease type, choose objective 
+      criteria, and specify processes that rely on clinical judgments.
+FAU - Chelen, Julia S C
+AU  - Chelen JSC
+AD  - Julia S. C. Chelen, PhD, is a Research Associate; Amanda N. Perry, CCRP is a 
+      Research Project Specialist; Maia L. Crawford, MS, is Research Project Manager; 
+      and Amber E. Barnato, MD, MPH, MS, FACPM, is a Professor and Director, Health 
+      Policy & Clinical Practice; all at The Dartmouth Institute for Health Policy and 
+      Clinical Practice, Geisel School of Medicine at Dartmouth, Lebanon, NH. Amber E. 
+      Barnato is also Professor of Medicine, Section of Palliative Care, Department of 
+      Medicine, Geisel School of Medicine at Dartmouth and Dartmouth-Hitchcock Medical 
+      Center, Lebanon, NH. Douglas B. White, MD, MAS, is Vice Chair and Professor of 
+      Critical Care Medicine and Director, Program on Ethics and Decision Making in 
+      Critical Illness, Department of Critical Care, University of Pittsburgh School of 
+      Medicine, Pittsburgh, PA. Stephanie Zaza, MD, MPH, is President, Board of 
+      Regents, American College of Preventive Medicine, Washington, DC. Deborah S. 
+      Feifer is a Presidential Scholar, Dartmouth College, Hanover, NH. The findings 
+      and conclusions in this article are those of the authors and do not necessarily 
+      reflect the views of the Agency for Healthcare Research and Quality or other 
+      sources of support.
+FAU - White, Douglas B
+AU  - White DB
+AD  - Julia S. C. Chelen, PhD, is a Research Associate; Amanda N. Perry, CCRP is a 
+      Research Project Specialist; Maia L. Crawford, MS, is Research Project Manager; 
+      and Amber E. Barnato, MD, MPH, MS, FACPM, is a Professor and Director, Health 
+      Policy & Clinical Practice; all at The Dartmouth Institute for Health Policy and 
+      Clinical Practice, Geisel School of Medicine at Dartmouth, Lebanon, NH. Amber E. 
+      Barnato is also Professor of Medicine, Section of Palliative Care, Department of 
+      Medicine, Geisel School of Medicine at Dartmouth and Dartmouth-Hitchcock Medical 
+      Center, Lebanon, NH. Douglas B. White, MD, MAS, is Vice Chair and Professor of 
+      Critical Care Medicine and Director, Program on Ethics and Decision Making in 
+      Critical Illness, Department of Critical Care, University of Pittsburgh School of 
+      Medicine, Pittsburgh, PA. Stephanie Zaza, MD, MPH, is President, Board of 
+      Regents, American College of Preventive Medicine, Washington, DC. Deborah S. 
+      Feifer is a Presidential Scholar, Dartmouth College, Hanover, NH. The findings 
+      and conclusions in this article are those of the authors and do not necessarily 
+      reflect the views of the Agency for Healthcare Research and Quality or other 
+      sources of support.
+FAU - Zaza, Stephanie
+AU  - Zaza S
+AD  - Julia S. C. Chelen, PhD, is a Research Associate; Amanda N. Perry, CCRP is a 
+      Research Project Specialist; Maia L. Crawford, MS, is Research Project Manager; 
+      and Amber E. Barnato, MD, MPH, MS, FACPM, is a Professor and Director, Health 
+      Policy & Clinical Practice; all at The Dartmouth Institute for Health Policy and 
+      Clinical Practice, Geisel School of Medicine at Dartmouth, Lebanon, NH. Amber E. 
+      Barnato is also Professor of Medicine, Section of Palliative Care, Department of 
+      Medicine, Geisel School of Medicine at Dartmouth and Dartmouth-Hitchcock Medical 
+      Center, Lebanon, NH. Douglas B. White, MD, MAS, is Vice Chair and Professor of 
+      Critical Care Medicine and Director, Program on Ethics and Decision Making in 
+      Critical Illness, Department of Critical Care, University of Pittsburgh School of 
+      Medicine, Pittsburgh, PA. Stephanie Zaza, MD, MPH, is President, Board of 
+      Regents, American College of Preventive Medicine, Washington, DC. Deborah S. 
+      Feifer is a Presidential Scholar, Dartmouth College, Hanover, NH. The findings 
+      and conclusions in this article are those of the authors and do not necessarily 
+      reflect the views of the Agency for Healthcare Research and Quality or other 
+      sources of support.
+FAU - Perry, Amanda N
+AU  - Perry AN
+AD  - Julia S. C. Chelen, PhD, is a Research Associate; Amanda N. Perry, CCRP is a 
+      Research Project Specialist; Maia L. Crawford, MS, is Research Project Manager; 
+      and Amber E. Barnato, MD, MPH, MS, FACPM, is a Professor and Director, Health 
+      Policy & Clinical Practice; all at The Dartmouth Institute for Health Policy and 
+      Clinical Practice, Geisel School of Medicine at Dartmouth, Lebanon, NH. Amber E. 
+      Barnato is also Professor of Medicine, Section of Palliative Care, Department of 
+      Medicine, Geisel School of Medicine at Dartmouth and Dartmouth-Hitchcock Medical 
+      Center, Lebanon, NH. Douglas B. White, MD, MAS, is Vice Chair and Professor of 
+      Critical Care Medicine and Director, Program on Ethics and Decision Making in 
+      Critical Illness, Department of Critical Care, University of Pittsburgh School of 
+      Medicine, Pittsburgh, PA. Stephanie Zaza, MD, MPH, is President, Board of 
+      Regents, American College of Preventive Medicine, Washington, DC. Deborah S. 
+      Feifer is a Presidential Scholar, Dartmouth College, Hanover, NH. The findings 
+      and conclusions in this article are those of the authors and do not necessarily 
+      reflect the views of the Agency for Healthcare Research and Quality or other 
+      sources of support.
+FAU - Feifer, Deborah S
+AU  - Feifer DS
+AD  - Julia S. C. Chelen, PhD, is a Research Associate; Amanda N. Perry, CCRP is a 
+      Research Project Specialist; Maia L. Crawford, MS, is Research Project Manager; 
+      and Amber E. Barnato, MD, MPH, MS, FACPM, is a Professor and Director, Health 
+      Policy & Clinical Practice; all at The Dartmouth Institute for Health Policy and 
+      Clinical Practice, Geisel School of Medicine at Dartmouth, Lebanon, NH. Amber E. 
+      Barnato is also Professor of Medicine, Section of Palliative Care, Department of 
+      Medicine, Geisel School of Medicine at Dartmouth and Dartmouth-Hitchcock Medical 
+      Center, Lebanon, NH. Douglas B. White, MD, MAS, is Vice Chair and Professor of 
+      Critical Care Medicine and Director, Program on Ethics and Decision Making in 
+      Critical Illness, Department of Critical Care, University of Pittsburgh School of 
+      Medicine, Pittsburgh, PA. Stephanie Zaza, MD, MPH, is President, Board of 
+      Regents, American College of Preventive Medicine, Washington, DC. Deborah S. 
+      Feifer is a Presidential Scholar, Dartmouth College, Hanover, NH. The findings 
+      and conclusions in this article are those of the authors and do not necessarily 
+      reflect the views of the Agency for Healthcare Research and Quality or other 
+      sources of support.
+FAU - Crawford, Maia L
+AU  - Crawford ML
+AD  - Julia S. C. Chelen, PhD, is a Research Associate; Amanda N. Perry, CCRP is a 
+      Research Project Specialist; Maia L. Crawford, MS, is Research Project Manager; 
+      and Amber E. Barnato, MD, MPH, MS, FACPM, is a Professor and Director, Health 
+      Policy & Clinical Practice; all at The Dartmouth Institute for Health Policy and 
+      Clinical Practice, Geisel School of Medicine at Dartmouth, Lebanon, NH. Amber E. 
+      Barnato is also Professor of Medicine, Section of Palliative Care, Department of 
+      Medicine, Geisel School of Medicine at Dartmouth and Dartmouth-Hitchcock Medical 
+      Center, Lebanon, NH. Douglas B. White, MD, MAS, is Vice Chair and Professor of 
+      Critical Care Medicine and Director, Program on Ethics and Decision Making in 
+      Critical Illness, Department of Critical Care, University of Pittsburgh School of 
+      Medicine, Pittsburgh, PA. Stephanie Zaza, MD, MPH, is President, Board of 
+      Regents, American College of Preventive Medicine, Washington, DC. Deborah S. 
+      Feifer is a Presidential Scholar, Dartmouth College, Hanover, NH. The findings 
+      and conclusions in this article are those of the authors and do not necessarily 
+      reflect the views of the Agency for Healthcare Research and Quality or other 
+      sources of support.
+FAU - Barnato, Amber E
+AU  - Barnato AE
+AD  - Julia S. C. Chelen, PhD, is a Research Associate; Amanda N. Perry, CCRP is a 
+      Research Project Specialist; Maia L. Crawford, MS, is Research Project Manager; 
+      and Amber E. Barnato, MD, MPH, MS, FACPM, is a Professor and Director, Health 
+      Policy & Clinical Practice; all at The Dartmouth Institute for Health Policy and 
+      Clinical Practice, Geisel School of Medicine at Dartmouth, Lebanon, NH. Amber E. 
+      Barnato is also Professor of Medicine, Section of Palliative Care, Department of 
+      Medicine, Geisel School of Medicine at Dartmouth and Dartmouth-Hitchcock Medical 
+      Center, Lebanon, NH. Douglas B. White, MD, MAS, is Vice Chair and Professor of 
+      Critical Care Medicine and Director, Program on Ethics and Decision Making in 
+      Critical Illness, Department of Critical Care, University of Pittsburgh School of 
+      Medicine, Pittsburgh, PA. Stephanie Zaza, MD, MPH, is President, Board of 
+      Regents, American College of Preventive Medicine, Washington, DC. Deborah S. 
+      Feifer is a Presidential Scholar, Dartmouth College, Hanover, NH. The findings 
+      and conclusions in this article are those of the authors and do not necessarily 
+      reflect the views of the Agency for Healthcare Research and Quality or other 
+      sources of support.
+LA  - eng
+GR  - K24 HL148314/HL/NHLBI NIH HHS/United States
+GR  - U19 HS024075/HS/AHRQ HHS/United States
+PT  - Journal Article
+DEP - 20210609
+PL  - United States
+TA  - Health Secur
+JT  - Health security
+JID - 101654694
+SB  - IM
+MH  - *COVID-19
+MH  - Cross-Sectional Studies
+MH  - Health Care Rationing
+MH  - Humans
+MH  - Policy
+MH  - Resource Allocation
+MH  - SARS-CoV-2
+MH  - *Triage
+MH  - Ventilators, Mechanical
+PMC - PMC10773001
+OTO - NOTNLM
+OT  - COVID-19
+OT  - Epidemic management/response
+OT  - Ethics
+OT  - SARS-CoV-2
+OT  - Triage
+OT  - Ventilator allocation
+EDAT- 2021/06/11 06:00
+MHDA- 2021/10/26 06:00
+PMCR- 2022/10/01
+CRDT- 2021/06/10 05:31
+PHST- 2021/06/11 06:00 [pubmed]
+PHST- 2021/10/26 06:00 [medline]
+PHST- 2021/06/10 05:31 [entrez]
+PHST- 2022/10/01 00:00 [pmc-release]
+AID - 10.1089/hs.2020.0166 [pii]
+AID - 10.1089/hs.2020.0166 [doi]
+PST - ppublish
+SO  - Health Secur. 2021 Sep-Oct;19(5):459-467. doi: 10.1089/hs.2020.0166. Epub 2021 
+      Jun 9.
+
+PMID- 39748331
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250103
+LR  - 20250105
+IS  - 1129-2377 (Electronic)
+IS  - 1129-2369 (Print)
+IS  - 1129-2369 (Linking)
+VI  - 26
+IP  - 1
+DP  - 2025 Jan 2
+TI  - Influence of next-generation artificial intelligence on headache research, 
+      diagnosis and treatment: the junior editorial board members' vision - part 2.
+PG  - 2
+LID - 10.1186/s10194-024-01944-7 [doi]
+LID - 2
+AB  - Part 2 explores the transformative potential of artificial intelligence (AI) in 
+      addressing the complexities of headache disorders through innovative approaches, 
+      including digital twin models, wearable healthcare technologies and biosensors, 
+      and AI-driven drug discovery. Digital twins, as dynamic digital representations 
+      of patients, offer opportunities for personalized headache management by 
+      integrating diverse datasets such as neuroimaging, multiomics, and wearable 
+      sensor data to advance headache research, optimize treatment, and enable virtual 
+      trials. In addition, AI-driven wearable devices equipped with next-generation 
+      biosensors combined with multi-agent chatbots could enable real-time 
+      physiological and biochemical monitoring, diagnosing, facilitating early headache 
+      attack forecasting and prevention, disease tracking, and personalized 
+      interventions. Furthermore, AI-driven advances in drug discovery leverage machine 
+      learning and generative AI to accelerate the identification of novel therapeutic 
+      targets and optimize treatment strategies for migraine and other headache 
+      disorders. Despite these advances, challenges such as data standardization, model 
+      explainability, and ethical considerations remain pivotal. Collaborative efforts 
+      between clinicians, biomedical and biotechnological engineers, AI scientists, 
+      legal representatives and bioethics experts are essential to overcoming these 
+      barriers and unlocking AI's full potential in transforming headache research and 
+      healthcare. This is a call to action in proposing novel frameworks for 
+      integrating AI-based technologies into headache care.
+CI  - © 2024. The Author(s).
+FAU - Petrušić, Igor
+AU  - Petrušić I
+AD  - Laboratory for Advanced Analysis of Neuroimages, Faculty of Physical Chemistry, 
+      University of Belgrade, Belgrade, Serbia. ip7med@yahoo.com.
+FAU - Chiang, Chia-Chun
+AU  - Chiang CC
+AD  - Department of Neurology, Mayo Clinic, Rochester, MN, USA.
+FAU - Garcia-Azorin, David
+AU  - Garcia-Azorin D
+AD  - Department of Medicine, Toxicology and Dermatology, Faculty of Medicine, 
+      University of Valladolid, Valladolid, Spain.
+AD  - Department of Neurology, Hospital Universitario Río Hortega, Valladolid, Spain.
+FAU - Ha, Woo-Seok
+AU  - Ha WS
+AD  - Department of Neurology, Severance Hospital, Yonsei University College of 
+      Medicine, Seoul, Republic of Korea.
+FAU - Ornello, Raffaele
+AU  - Ornello R
+AD  - Department of Biotechnological and Applied Clinical Sciences, University of 
+      L'Aquila, L'Aquila, Italy.
+FAU - Pellesi, Lanfranco
+AU  - Pellesi L
+AD  - Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public 
+      Health, University of Southern Denmark, Odense, Denmark.
+FAU - Rubio-Beltrán, Eloisa
+AU  - Rubio-Beltrán E
+AD  - Headache Group. Wolfson Sensory, Pain and Regeneration Centre, Institute of 
+      Psychiatry, Psychology and Neuroscience, King's College London, London, UK.
+FAU - Ruscheweyh, Ruth
+AU  - Ruscheweyh R
+AD  - Department of Neurology, LMU University Hospital, LMU Munich, Munich, Germany.
+FAU - Waliszewska-Prosół, Marta
+AU  - Waliszewska-Prosół M
+AD  - Department of Neurology, Wrocław Medical University, Wrocław, Poland.
+FAU - Wells-Gatnik, William
+AU  - Wells-Gatnik W
+AD  - Unitelma Sapienza University of Rome, Rome, Italy.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20250102
+PL  - England
+TA  - J Headache Pain
+JT  - The journal of headache and pain
+JID - 100940562
+SB  - IM
+MH  - Humans
+MH  - *Artificial Intelligence/trends
+MH  - Headache/therapy/diagnosis
+MH  - Wearable Electronic Devices/trends
+MH  - Biomedical Research/methods/trends
+PMC - PMC11697626
+OTO - NOTNLM
+OT  - Biosensors
+OT  - Chatbot
+OT  - Digital twin
+OT  - Drug discovery
+OT  - Machine learning
+OT  - Migraine
+OT  - Wearable devices
+COIS- Declarations. Ethics approval and consent to participate: Not applicable. 
+      Competing interests: All authors are Junior Editors of The Journal of Headache 
+      and Pain. IP also serves as Head of Imaging Section of the SN Comprehensive 
+      Clinical Medicine journal and as the Guest Editor in The Journal of Headache and 
+      Pain. Out of this work, LP has been employed by Lundbeck in the past two years. 
+      RR has received travel grants, honoraria for talks or advisory boards from 
+      AbbVie, Lilly, Lundbeck, Novartis, Pfizer and Teva. MW-P reports personal fees 
+      from AbbVie, Pfizer, Polpharma and Teva for speaker activities. ERB declares no 
+      further conflicts of interest.
+EDAT- 2025/01/03 06:21
+MHDA- 2025/01/03 06:22
+PMCR- 2025/01/02
+CRDT- 2025/01/03 00:56
+PHST- 2024/11/28 00:00 [received]
+PHST- 2024/12/27 00:00 [accepted]
+PHST- 2025/01/03 06:22 [medline]
+PHST- 2025/01/03 06:21 [pubmed]
+PHST- 2025/01/03 00:56 [entrez]
+PHST- 2025/01/02 00:00 [pmc-release]
+AID - 10.1186/s10194-024-01944-7 [pii]
+AID - 1944 [pii]
+AID - 10.1186/s10194-024-01944-7 [doi]
+PST - epublish
+SO  - J Headache Pain. 2025 Jan 2;26(1):2. doi: 10.1186/s10194-024-01944-7.
+
+PMID- 36870586
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20230404
+LR  - 20230404
+IS  - 1532-0480 (Electronic)
+IS  - 1532-0464 (Linking)
+VI  - 140
+DP  - 2023 Apr
+TI  - Integrating a new knowledge organisation system for monoclonal antibodies for 
+      therapeutic use authorised in Europe into HeTOP terminology-ontology server.
+PG  - 104325
+LID - S1532-0464(23)00046-1 [pii]
+LID - 10.1016/j.jbi.2023.104325 [doi]
+AB  - Monoclonal antibodies (MAs) are increasingly used in the therapeutic arsenal. 
+      Clinical Data Warehouses (CDWs) offer unprecedented opportunities for research on 
+      real-word data. The objective of this work is to develop a knowledge organization 
+      system on MAs for therapeutic use (MATUs) applicable in Europe to query CDWs from 
+      a multi-terminology server (HeTOP). After expert consensus, three main health 
+      thesauri were selected: the MeSH thesaurus, the National Cancer Institute 
+      thesaurus (NCIt) and the SNOMED CT. These thesauri contain 1,723 MAs concepts, 
+      but only 99 (5.7 %) are identified as MATUs. The knowledge organisation system 
+      proposed in this article is a six-level hierarchical system according to their 
+      main therapeutic target. It includes 193 different concepts organised in a cross 
+      lingual terminology server, which will allow the inclusion of semantic 
+      extensions. Ninety nine (51.3 %) MATUs concepts and 94 (48.7 %) hierarchical 
+      concepts composed the knowledge organisation system. Two separates groups (an 
+      expert group and a validation group) carried out the selection, creation and 
+      validation processes. Queries identify, for unstructured data, 83 out of 99 
+      (83.8 %) MATUs corresponding to 45,262 patients, 347,035 hospital stays and 
+      427,544 health documents, and for structured data, 61 out of 99 (61.6 %) MATUs 
+      corresponding to 9,218 patients, 59,643 hospital stays and 104,737 hospital 
+      prescriptions. The volume of data in the CDW demonstrated the potential for using 
+      these data in clinical research, although not all MATUs are present in the CDW 
+      (16 missing for unstructured data and 38 for structured data). The knowledge 
+      organisation system proposed here improves the understanding of MATUs, the 
+      quality of queries and helps clinical researchers retrieve relevant medical 
+      information. The use of this model in CDW allows for the rapid identification of 
+      a large number of patients and health documents, either directly by a MATU of 
+      interest (e.g. Rituximab) but also by searching for parent concepts (e.g. 
+      Anti-CD20 Monoclonal Antibody).
+CI  - Copyright © 2023 Elsevier Inc. All rights reserved.
+FAU - Léguillon, Romain
+AU  - Léguillon R
+AD  - Department of Digital Health, Rouen University Hospital, Rouen, France; 
+      Department of Pharmacy, Rouen University Hospital, Rouen, France; Laboratoire 
+      d'Informatique Médicale et d'Ingénierie des Connaissances en e-Santé (LIMICS), 
+      U1142, INSERM, Sorbonne Université, Paris, France. Electronic address: 
+      romain.leguillon@chu-rouen.fr.
+FAU - Gosselin, Laura
+AU  - Gosselin L
+AD  - Department of Digital Health, Rouen University Hospital, Rouen, France; 
+      Department of Pharmacy, Rouen University Hospital, Rouen, France.
+FAU - Carnoy, Christophe
+AU  - Carnoy C
+AD  - Univ. Lille, CNRS, Inserm, CHU Lille, Institut Pasteur de Lille, U1019 - UMR 9017 
+      - CIIL - Center for Infection and Immunity of Lille, F-59000 Lille, France; 
+      GIVRE, Univ-Lille, France.
+FAU - Pressat-Laffouilhere, Thibaut
+AU  - Pressat-Laffouilhere T
+AD  - Clinique Ambroise Paré, groupe ELSAN Department of medical information, 387 Rte 
+      de Saint-Simon, F-31100 Toulouse, France.
+FAU - Letord, Catherine
+AU  - Letord C
+AD  - Department of Digital Health, Rouen University Hospital, Rouen, France; 
+      Laboratoire d'Informatique Médicale et d'Ingénierie des Connaissances en e-Santé 
+      (LIMICS), U1142, INSERM, Sorbonne Université, Paris, France.
+FAU - Dahamna, Badisse
+AU  - Dahamna B
+AD  - Department of Digital Health, Rouen University Hospital, Rouen, France; 
+      Laboratoire d'Informatique Médicale et d'Ingénierie des Connaissances en e-Santé 
+      (LIMICS), U1142, INSERM, Sorbonne Université, Paris, France.
+FAU - Darmoni, Stéfan J
+AU  - Darmoni SJ
+AD  - Department of Digital Health, Rouen University Hospital, Rouen, France; 
+      Laboratoire d'Informatique Médicale et d'Ingénierie des Connaissances en e-Santé 
+      (LIMICS), U1142, INSERM, Sorbonne Université, Paris, France.
+FAU - Grosjean, Julien
+AU  - Grosjean J
+AD  - Department of Digital Health, Rouen University Hospital, Rouen, France; 
+      Laboratoire d'Informatique Médicale et d'Ingénierie des Connaissances en e-Santé 
+      (LIMICS), U1142, INSERM, Sorbonne Université, Paris, France.
+LA  - eng
+PT  - Journal Article
+DEP - 20230302
+PL  - United States
+TA  - J Biomed Inform
+JT  - Journal of biomedical informatics
+JID - 100970413
+RN  - 0 (Antibodies, Monoclonal)
+SB  - IM
+MH  - Humans
+MH  - *Antibodies, Monoclonal/therapeutic use
+MH  - *Vocabulary, Controlled
+MH  - Systematized Nomenclature of Medicine
+MH  - Data Warehousing
+MH  - Europe
+OTO - NOTNLM
+OT  - Data warehousing
+OT  - Monoclonal antibodies
+OT  - Natural language processing
+OT  - Thesaurus
+COIS- Declaration of Competing Interest The authors declare that they have no known 
+      competing financial interests or personal relationships that could have appeared 
+      to influence the work reported in this paper.
+EDAT- 2023/03/05 06:00
+MHDA- 2023/04/04 06:42
+CRDT- 2023/03/04 19:32
+PHST- 2022/06/02 00:00 [received]
+PHST- 2023/02/06 00:00 [revised]
+PHST- 2023/02/25 00:00 [accepted]
+PHST- 2023/04/04 06:42 [medline]
+PHST- 2023/03/05 06:00 [pubmed]
+PHST- 2023/03/04 19:32 [entrez]
+AID - S1532-0464(23)00046-1 [pii]
+AID - 10.1016/j.jbi.2023.104325 [doi]
+PST - ppublish
+SO  - J Biomed Inform. 2023 Apr;140:104325. doi: 10.1016/j.jbi.2023.104325. Epub 2023 
+      Mar 2.
+
+PMID- 40026780
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250304
+IS  - 1179-7258 (Print)
+IS  - 1179-7258 (Electronic)
+IS  - 1179-7258 (Linking)
+VI  - 16
+DP  - 2025
+TI  - Application of Artificial Intelligence Generated Content in Medical Examinations.
+PG  - 331-339
+LID - 10.2147/AMEP.S492895 [doi]
+AB  - As the rapid development of large language model, artificial intelligence 
+      generated content (AIGC) presents novel opportunities for constructing medical 
+      examination questions. However, it is unclear about the way of effectively 
+      utilizing AIGC for designing medical questions. AIGC is characterized by its 
+      rapid response capabilities and high efficiency, as well as good performance in 
+      mimicking clinical realities. In this study, we revealed the limitations inherent 
+      in paper-based examinations, and provided a streamlined instruction for 
+      generating questions using AIGC, with a particular focus on multiple-choice 
+      questions, case study questions, and video questions. Manual review remains 
+      necessary to ensure the accuracy and quality of the generated content. Future 
+      development will be benefited from technologies like retrieval augmented 
+      generation, multi-agent system, and video generation technology. As AIGC 
+      continues to evolve, it is anticipated to bring transformative changes to medical 
+      examinations, enhancing the quality of examination preparation, and contributing 
+      to the effective cultivation of medical students.
+CI  - © 2025 Li and Wu.
+FAU - Li, Rui
+AU  - Li R
+AD  - Emergency Department, Tongji Hospital, Tongji Medical College, Huazhong 
+      University of Science and Technology, Wuhan, People's Republic of China.
+FAU - Wu, Tong
+AU  - Wu T
+AUID- ORCID: 0000-0002-0842-5623
+AD  - National Clinical Research Center for Obstetrical and Gynecological Diseases, 
+      Tongji Hospital, Tongji Medical College, Huazhong University of Science and 
+      Technology, Wuhan, People's Republic of China.
+AD  - Key Laboratory of Cancer Invasion and Metastasis, Ministry of Education, Tongji 
+      Hospital, Tongji Medical College, Huazhong University of Science and Technology, 
+      Wuhan, People's Republic of China.
+AD  - Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, 
+      Huazhong University of Science and Technology, Wuhan, People's Republic of China.
+LA  - eng
+PT  - Journal Article
+DEP - 20250225
+PL  - New Zealand
+TA  - Adv Med Educ Pract
+JT  - Advances in medical education and practice
+JID - 101562700
+PMC - PMC11871906
+OTO - NOTNLM
+OT  - artificial intelligence generated content
+OT  - large language model
+OT  - medical education
+OT  - multiple-choice question
+COIS- The authors declare that they have no competing interests in this work.
+EDAT- 2025/03/03 17:13
+MHDA- 2025/03/03 17:14
+PMCR- 2025/02/25
+CRDT- 2025/03/03 06:12
+PHST- 2024/08/24 00:00 [received]
+PHST- 2025/02/21 00:00 [accepted]
+PHST- 2025/03/03 17:14 [medline]
+PHST- 2025/03/03 17:13 [pubmed]
+PHST- 2025/03/03 06:12 [entrez]
+PHST- 2025/02/25 00:00 [pmc-release]
+AID - 492895 [pii]
+AID - 10.2147/AMEP.S492895 [doi]
+PST - epublish
+SO  - Adv Med Educ Pract. 2025 Feb 25;16:331-339. doi: 10.2147/AMEP.S492895. 
+      eCollection 2025.
+
+PMID- 40741342
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250802
+IS  - 2001-0370 (Print)
+IS  - 2001-0370 (Electronic)
+IS  - 2001-0370 (Linking)
+VI  - 28
+DP  - 2025
+TI  - Leveraging MDS2 and SBOM data for LLM-assisted vulnerability analysis of medical 
+      devices.
+PG  - 267-280
+LID - 10.1016/j.csbj.2025.07.012 [doi]
+AB  - This study investigated the use of a semi-automated, Retrieval-Augmented 
+      Generation (RAG)-based multi-agent architecture to analyze security-relevant data 
+      and assemble specialized exploitation paths targeting medical devices. The input 
+      dataset comprised device-specific sources, namely, the Manufacturer Disclosure 
+      Statement for Medical Device Security (MDS2) documents and Software Bills of 
+      Materials (SBOMs), enriched with public vulnerability databases, including Common 
+      Vulnerabilities and Exposures (CVE), Known Exploited Vulnerabilities (KEV), and 
+      Metasploit exploit records. The objective was to assess whether a modular, Large 
+      Language Model (LLM)-driven agent system could autonomously correlate device 
+      metadata with known vulnerabilities and existing exploit information to support 
+      structured threat modeling. The architecture follows a static RAG design based on 
+      predefined prompts and fixed retrieval logic, without autonomous agent planning 
+      or dynamic query adaptation. The developed Vulnerability Intelligence for Threat 
+      Analysis in Medical Security (VITAMedSec) system operates under human-prompted 
+      supervision and successfully synthesizes actionable insights and exploitation 
+      paths without requiring manual step-by-step input during execution. Although 
+      technically coherent results were obtained under controlled conditions, 
+      real-world validation remains a critical avenue for future research. This study 
+      further discusses the dual-use implications of such an agent-based framework, its 
+      relevance to patient safety in medical device cybersecurity, and the broader 
+      applicability of the proposed architecture to other critical infrastructure 
+      sectors. These findings emphasize both the technical potential and ethical 
+      responsibility for applying semi-automated AI workflows in medical cybersecurity 
+      contexts.
+CI  - © 2025 The Author(s).
+FAU - Stein, Stefan
+AU  - Stein S
+AD  - Department of Computer Science and Media, Brandenburg University of Applied 
+      Sciences, Magdeburger Straße 50, Brandenburg an der Havel, 14770, Brandenburg, 
+      Germany.
+FAU - Pilgermann, Michael
+AU  - Pilgermann M
+AD  - Department of Computer Science and Media, Brandenburg University of Applied 
+      Sciences, Magdeburger Straße 50, Brandenburg an der Havel, 14770, Brandenburg, 
+      Germany.
+FAU - Weber, Simon
+AU  - Weber S
+AD  - Department of Computer Science, Heinrich-Heine-University Dusseldorf, 
+      Universitätsstraße 1, Düsseldorf, 40225, North Rhine-Westphalia, Germany.
+FAU - Sedlmayr, Martin
+AU  - Sedlmayr M
+AD  - Institute for Medical Informatics and Biometry, Dresden University of Technology, 
+      Fetscherstraße 74, Dresden, 01307, Saxony, Germany.
+LA  - eng
+PT  - Journal Article
+DEP - 20250717
+PL  - Netherlands
+TA  - Comput Struct Biotechnol J
+JT  - Computational and structural biotechnology journal
+JID - 101585369
+PMC - PMC12309023
+OTO - NOTNLM
+OT  - Cyber security
+OT  - IT security
+OT  - Large Language Model (LLM)
+OT  - MDS2
+OT  - Manufacturer disclosure statement for medical device security
+OT  - Medical cyber-physical systems
+OT  - Medical device
+OT  - Medical information system
+OT  - Operational technology (OT) security
+OT  - Vulnerabilities
+COIS- The authors declare no competing interests.
+EDAT- 2025/07/31 12:11
+MHDA- 2025/07/31 12:12
+PMCR- 2025/07/17
+CRDT- 2025/07/31 05:38
+PHST- 2025/04/30 00:00 [received]
+PHST- 2025/07/08 00:00 [revised]
+PHST- 2025/07/11 00:00 [accepted]
+PHST- 2025/07/31 12:12 [medline]
+PHST- 2025/07/31 12:11 [pubmed]
+PHST- 2025/07/31 05:38 [entrez]
+PHST- 2025/07/17 00:00 [pmc-release]
+AID - S2001-0370(25)00278-8 [pii]
+AID - 10.1016/j.csbj.2025.07.012 [doi]
+PST - epublish
+SO  - Comput Struct Biotechnol J. 2025 Jul 17;28:267-280. doi: 
+      10.1016/j.csbj.2025.07.012. eCollection 2025.
+
+PMID- 40486693
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250611
+IS  - 2772-8293 (Electronic)
+IS  - 2772-8293 (Linking)
+VI  - 4
+IP  - 3
+DP  - 2025 Aug
+TI  - The PRIMERO birth cohort: Design and baseline characteristics.
+PG  - 100470
+LID - 10.1016/j.jacig.2025.100470 [doi]
+LID - 100470
+AB  - BACKGROUND: Although early-life respiratory illnesses (RIs) are linked to 
+      childhood asthma, it is unclear whether children are predisposed to both 
+      conditions or if RIs induce alterations that lead to asthma. Puerto Rican 
+      children, who bear a disproportionate burden of early-life RIs and asthma, are an 
+      important population for studying this relationship. OBJECTIVE: We sought to 
+      describe the design and baseline characteristics of the Puerto Rican Infant 
+      Metagenomic and Epidemiologic Study of Respiratory Outcomes (PRIMERO) birth 
+      cohort. METHODS: PRIMERO is designed to examine the role of respiratory viruses 
+      on the development of RIs and asthma. Pregnant women were recruited at Hospital 
+      Interamericano de Medicina Avanzada-San Pablo in Caguas, Puerto Rico. 
+      Questionnaires at birth and annual follow-ups gather clinical, social, and 
+      environmental data. Collected samples include postterm maternal blood; infant 
+      cord blood; the child's blood at year 2; and the child's nasal airway epithelium 
+      at birth, during RIs over the first 2 years, and annually until age 5. RESULTS: 
+      We enrolled 2,100 mother-child dyads into the PRIMERO study between February 2020 
+      and June 2023, representing 59% of births at Hospital Interamericano de Medicina 
+      Avanzada. As of April 29, 2024, 2,069 participants remain active, with high rates 
+      of biospecimen collection and annual visit participation. Illness surveillance 
+      detected 6,076 RIs, with 38.4% involving the lower respiratory tract. CONCLUSION: 
+      The PRIMERO birth cohort study, with its comprehensive data on viral exposures, 
+      respiratory outcomes, and airway molecular phenotypes in a high-risk population 
+      of Puerto Rican children, is uniquely positioned to address long-standing 
+      questions about the early-life determinants and mechanisms underlying 
+      virus-related asthma development.
+CI  - © 2025 The Authors.
+FAU - Witonsky, Jonathan I
+AU  - Witonsky JI
+AD  - Department of Pediatrics, University of California, San Francisco, Calif.
+FAU - Elhawary, Jennifer R
+AU  - Elhawary JR
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Eng, Celeste
+AU  - Eng C
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Oh, Sam S
+AU  - Oh SS
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Salazar, Sandra
+AU  - Salazar S
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Contreras, Maria G
+AU  - Contreras MG
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Medina, Vivian
+AU  - Medina V
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Secor, Elizabeth A
+AU  - Secor EA
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Zhang, Priscilla
+AU  - Zhang P
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Everman, Jamie L
+AU  - Everman JL
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Fairbanks-Mahnke, Ana
+AU  - Fairbanks-Mahnke A
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Pruesse, Elmar
+AU  - Pruesse E
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Sajuthi, Satria P
+AU  - Sajuthi SP
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Chang, Chih-Hao
+AU  - Chang CH
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Guerrero, Tsunami Rosado
+AU  - Guerrero TR
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Fuentes, Keyshla Canales
+AU  - Fuentes KC
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Lopez, Natalie
+AU  - Lopez N
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Montañez-López, Chris Angely
+AU  - Montañez-López CA
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Morales, Emily Vazquez
+AU  - Morales EV
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Morales, Nicole Vazquez
+AU  - Morales NV
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Otero, Richeliz Alfonso
+AU  - Otero RA
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Rivera, Raymarie Colon
+AU  - Rivera RC
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Rodriguez, Leysha
+AU  - Rodriguez L
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Vazquez, Gabriela
+AU  - Vazquez G
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Hu, Donglei
+AU  - Hu D
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Huntsman, Scott
+AU  - Huntsman S
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Jackson, Nathan D
+AU  - Jackson ND
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Li, Yingchun
+AU  - Li Y
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Morin, Andrew
+AU  - Morin A
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Nieves, Natalie A
+AU  - Nieves NA
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Rios, Cydney
+AU  - Rios C
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Serrano, Gonzalo
+AU  - Serrano G
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+FAU - Williams, Blake J M
+AU  - Williams BJM
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Ziv, Elad
+AU  - Ziv E
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Moore, Camille M
+AU  - Moore CM
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+FAU - Sheppard, Dean
+AU  - Sheppard D
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Burchard, Esteban González
+AU  - Burchard EG
+AD  - Department of Medicine, University of California, San Francisco, Calif.
+FAU - Seibold, Max A
+AU  - Seibold MA
+AD  - Center for Genes, Environment & Health, National Jewish Health, Denver, Colo.
+AD  - Department of Pediatrics and Division of Pulmonary Sciences and Critical Care 
+      Medicine, Department of Medicine, University of Colorado, Aurora, Colo.
+FAU - Rodríguez-Santana, Jose R
+AU  - Rodríguez-Santana JR
+AD  - Centro de Neumología Pediátrica, San Juan, Puerto Rico.
+LA  - eng
+PT  - Journal Article
+DEP - 20250411
+PL  - United States
+TA  - J Allergy Clin Immunol Glob
+JT  - The journal of allergy and clinical immunology. Global
+JID - 9918453488706676
+PMC - PMC12140944
+OTO - NOTNLM
+OT  - Childhood asthma
+OT  - Puerto Rico
+OT  - birth cohort
+OT  - gene–environment interactions
+OT  - health disparities
+OT  - respiratory illness
+OT  - transcriptomics
+OT  - viral pathogen detection
+COIS- Supported in part by the Sandler Family Foundation; the American Asthma 
+      Foundation; the Amos Medical Faculty Development Program from the Robert Wood 
+      Johnson Foundation; the Harry Wm. and Diana V. Hind Distinguished Professor in 
+      Pharmaceutical Sciences II; the American Lung Association (CAALA2023); the 
+      Wohlberg and Lambert Endowed Chair of Pharmacogenomics (M.A.S.); and the National 
+      Institutes of Health/National Heart, Lung, and Blood Institute (5U01HL138626 and 
+      1K23HL169911). The content of this publication is solely the responsibility of 
+      the authors and does not necessarily reflect the views or policies of the US 
+      Department of Health and Human Services, nor does mention of trade names, 
+      commercial products, or organizations imply endorsement by the US government. 
+      Declaration of generative AI and AI-assisted technologies in the writing process: 
+      During the preparation of this work, the authors used ChatGPT 4o, Perplexity, and 
+      Grammarly to improve language and readability. After using these tools/services, 
+      the authors reviewed and edited the content as needed. They take full 
+      responsibility for the content of the publication. Disclosure of potential 
+      conflict of interest: S. Oh is currently employed by Amgen Inc. M. A. Seibold 
+      reports receipt of research funding from Genentech, Medimmune, and Pfizer. D. 
+      Sheppard is a scientific founder of Pliant Therapeutics. The rest of the authors 
+      declare that they have no relevant conflicts of interest.
+EDAT- 2025/06/09 12:31
+MHDA- 2025/06/09 12:32
+PMCR- 2025/04/11
+CRDT- 2025/06/09 06:45
+PHST- 2024/08/21 00:00 [received]
+PHST- 2025/01/23 00:00 [revised]
+PHST- 2025/02/01 00:00 [accepted]
+PHST- 2025/06/09 12:32 [medline]
+PHST- 2025/06/09 12:31 [pubmed]
+PHST- 2025/06/09 06:45 [entrez]
+PHST- 2025/04/11 00:00 [pmc-release]
+AID - S2772-8293(25)00071-2 [pii]
+AID - 100470 [pii]
+AID - 10.1016/j.jacig.2025.100470 [doi]
+PST - epublish
+SO  - J Allergy Clin Immunol Glob. 2025 Apr 11;4(3):100470. doi: 
+      10.1016/j.jacig.2025.100470. eCollection 2025 Aug.
+
+PMID- 39514191
+OWN - NLM
+STAT- Publisher
+LR  - 20241108
+IS  - 1538-3598 (Electronic)
+IS  - 0098-7484 (Linking)
+DP  - 2024 Nov 8
+TI  - National Academies President on How to Use Generative AI Responsibly in 
+      Scientific Research.
+LID - 10.1001/jama.2024.14025 [doi]
+FAU - Bibbins-Domingo, Kirsten
+AU  - Bibbins-Domingo K
+AD  - Editor in Chief, JAMA.
+FAU - Hswen, Yulin
+AU  - Hswen Y
+AD  - Associate Editor, JAMA.
+LA  - eng
+PT  - Comment
+PT  - Journal Article
+DEP - 20241108
+PL  - United States
+TA  - JAMA
+JT  - JAMA
+JID - 7501160
+SB  - IM
+CON - JAMA. 2024 Apr 2;331(13):1096-1098. doi: 10.1001/jama.2024.3471. PMID: 38451540
+OAB - This Medical News article is an interview with National Academy of Sciences 
+      President Marcia McNutt, PhD, and JAMA Editor in Chief Kirsten Bibbins-Domingo, 
+      PhD, MD, MAS, about responsible use of generative AI for scientific research.
+OABL- eng
+EDAT- 2024/11/13 13:47
+MHDA- 2024/11/13 13:47
+CRDT- 2024/11/08 11:32
+PHST- 2024/11/13 13:47 [medline]
+PHST- 2024/11/13 13:47 [pubmed]
+PHST- 2024/11/08 11:32 [entrez]
+AID - 2826188 [pii]
+AID - 10.1001/jama.2024.14025 [doi]
+PST - aheadofprint
+SO  - JAMA. 2024 Nov 8. doi: 10.1001/jama.2024.14025.
